@@ -20,4 +20,7 @@ dialog.grOut{height:fit-content;margin:auto;width:min(calc(100% - 32px),480px);b
 .wins li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:2px solid var(--line)}.wins .hero-art{width:52px;flex:none}.wins li>div{flex:1;display:grid;min-width:0;overflow-wrap:anywhere}.wins strong{line-height:1.2}.wins button{flex:none}.wins .by{color:var(--route);font-weight:600}
 .winTell .q{margin-top:22px}.winTell .chips{justify-content:center}
 .dares li{align-items:flex-start}.dares .row{margin-top:8px;justify-content:flex-start}.dares .chips{margin-top:8px}.dares+button{margin-top:14px}.dares .said{background:var(--tint);border-radius:12px;padding:6px 12px;margin-top:8px;justify-self:start}.dares .said.own{background:none;padding-inline:0;color:var(--soft)}
-.dareNew .chips button{text-align:left}.dareWon{text-align:center}
+.dareNew .chips button{text-align:left}.dareWon,.runLost,.runAsk{text-align:center}.dareNew>.q,#dare-mins .q{margin-top:22px}
+.told>div{display:flex;gap:12px;align-items:center;margin-bottom:8px}.told .hero-art{width:56px;flex:none}.told p{margin:0;overflow-wrap:anywhere;min-width:0}
+.run{min-height:100dvh;display:grid;align-content:center;justify-items:center;text-align:center;gap:12px;padding:32px 24px;background:var(--sea);color:#fff;box-sizing:border-box}.run p{overflow-wrap:anywhere;max-width:100%}.run-hero .hero-art{height:190px;width:auto}.run-left{display:grid;margin:8px 0}.run-left small{color:inherit}.run-left b{font:800 92px/1 var(--head);font-variant-numeric:tabular-nums}.run button{margin-top:20px}
+.run-how{padding-left:24px;margin:14px 0 20px}.run-how li{margin-top:10px;list-style:decimal}
