@@ -1,0 +1,9 @@
+{
+  "code": 2,
+  "name": "0.2",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.2.apk",
+  "news": {
+    "en": ["Stricter and faster checks", "The boss reacts while you wait", "Tidying steps ask for a photo", "The app tells you when there is a new version"],
+    "lt": ["Griežtesnis ir greitesnis tikrinimas", "Kol lauki, bosas nenustygsta vietoje", "Tvarkymosi užduotims reikia nuotraukos", "Programėlė praneša apie naują versiją"]
+  }
+}
