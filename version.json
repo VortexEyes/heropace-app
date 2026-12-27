@@ -1,17 +1,17 @@
 {
-  "code": 6,
-  "name": "0.6",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.6.apk",
+  "code": 7,
+  "name": "0.7",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.7.apk",
   "news": {
     "en": [
-      "Groups: make one, send the code and see who earns the most XP this week",
-      "Works together with the iPhone version",
-      "Mark a quest private to keep its XP off the board"
+      "21 new hairstyles, with lists for men, women and all",
+      "Training plans can fit your age, height and weight, if you add them",
+      "Say how a training step felt, and running and strength plans adjust"
     ],
     "lt": [
-      "Grupės: sukurk savo, nusiųsk kodą ir žiūrėk, kas per savaitę surinks daugiausia XP",
-      "Kartu gali žaisti ir „iPhone“ naudotojai",
-      "Pažymėk žygį privačiu ir jo XP lentelėje nebus skaičiuojami"
+      "21 nauja šukuosena: vyrams, moterims arba visos kartu",
+      "Treniruočių planai gali prisitaikyti prie amžiaus, ūgio ir svorio, jei juos įrašysi",
+      "Pasakyk, kaip sekėsi treniruotė, ir bėgimo bei jėgos planas prisitaikys"
     ]
   }
 }
