@@ -1,0 +1,128 @@
+
+.fx,.smoke circle,.shoot,.gleam,.embers{opacity:0}
+.me .pet-art,.cheer .pet-art{overflow:visible}
+.pet.tap .fx{opacity:1}.pet.tap .p-phoenix .fx{opacity:.55}
+@media(prefers-reduced-motion:no-preference){
+.pp{transform-box:view-box}
+:is(.me,.cheer) .pet-art{animation:breathe 2.8s ease-in-out infinite}
+.pet .blink{animation-delay:1.3s}
+:is(.me,.cheer) .pet-art .ph{animation:pt-look 9s ease-in-out infinite}
+@keyframes pt-look{0%,18%,46%,64%,92%,100%{transform:none}24%,40%{transform:rotate(-7deg)}70%,86%{transform:rotate(6deg) translateY(.8px)}}
+:is(.me,.cheer) .pet-art .ear{animation:pt-ear 6.5s ease-in-out infinite}:is(.me,.cheer) .pet-art .ear.l{animation:pt-ear-l 8.3s ease-in-out infinite}
+@keyframes pt-ear{0%,86%,92%,98%,100%{transform:none}89%,95%{transform:rotate(13deg)}}
+@keyframes pt-ear-l{0%,56%,62%,68%,100%{transform:none}59%,65%{transform:rotate(-13deg)}}
+:is(.me,.cheer) .pet-art .tail{animation:pt-tail 3.6s ease-in-out infinite}
+@keyframes pt-tail{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(11deg)}}
+.pet-art .flap{transform-box:fill-box;transform-origin:0 60%}.pet-art .flap.l{transform-origin:100% 60%}
+:is(.me,.cheer) .pet-art .flap{animation:pt-flap 1.4s ease-in-out infinite alternate}:is(.me,.cheer) .pet-art .flap.l{animation-name:pt-flap-l}
+@keyframes pt-flap{from{transform:rotate(3deg)}to{transform:rotate(-10deg)}}@keyframes pt-flap-l{from{transform:rotate(-3deg)}to{transform:rotate(10deg)}}
+.pet-art .twinkle path{transform-box:fill-box;transform-origin:50% 50%}
+:is(.me,.cheer) .pet-art .twinkle path{animation:pt-twinkle 2.6s var(--w,0s) ease-in-out infinite}
+@keyframes pt-twinkle{0%,100%{transform:none}50%{transform:scale(.35);opacity:.3}}
+:is(.me,.cheer) .pet-art .afloat{animation:pt-float 6s ease-in-out infinite}
+@keyframes pt-float{0%,100%{transform:none}25%{transform:translate(3px,-3px)}50%{transform:translate(0,-6px)}75%{transform:translate(-3px,-3px)}}
+.pet.tap .hearts{animation:none}.pet.tap .hearts path{opacity:0;animation:pt-heart 1.5s var(--w,0s) ease-out both}
+@keyframes pt-heart{0%{opacity:0;transform:translateY(6px) scale(.3)}25%{opacity:1;transform:scale(1.15)}70%{opacity:1}100%{opacity:0;transform:translateY(-9px) scale(.9)}}
+.pet.tap .pet-art .pb{animation:pt-jump .75s ease-in-out}
+@keyframes pt-jump{0%,100%{transform:none}22%{transform:scale(1.07,.88)}55%{transform:translateY(-15px) scale(.96,1.05)}84%{transform:scale(1.05,.93)}}
+.me.dance .pet .pb{animation:pt-groove .75s ease-in-out 2}
+@keyframes pt-groove{0%,50%,100%{transform:none}25%{transform:translate(-3px,-3px) rotate(-5deg)}75%{transform:translate(3px,-3px) rotate(5deg)}}
+.me .p-kitten .paw{animation:pt-paw 11s ease-in-out infinite}
+@keyframes pt-paw{0%,72%,92%,100%{transform:none}76%,84%{transform:translate(5px,-15px) rotate(-28deg)}80%,88%{transform:translate(4px,-10px) rotate(-8deg)}}
+.pet.tap .p-kitten .pb{animation:pt-pounce 1.3s ease-in-out}.pet.tap .p-kitten .tail{animation:pt-tail .5s ease-in-out 3}
+@keyframes pt-pounce{0%,100%{transform:none}14%,38%{transform:scale(1.08,.8)}20%,32%{transform:translateX(-1.5px) scale(1.08,.8)}26%{transform:translateX(1.5px) scale(1.08,.8)}60%{transform:translate(-7px,-20px) rotate(-7deg) scale(.95,1.07)}82%{transform:scale(1.07,.9)}}
+.me .p-bunny .nose{animation:pt-sniff 3.4s ease-in-out infinite}
+@keyframes pt-sniff{0%,55%,100%{transform:none}62%,76%,90%{transform:translateY(-1.1px) scale(1.15,.9)}69%,83%{transform:translateY(.4px)}}
+.pet.tap .p-bunny .pb{animation:pt-jump .6s ease-in-out 3}.pet.tap .p-bunny .ear{animation:pt-ear-up .6s ease-in-out 3}.pet.tap .p-bunny .ear.l{animation:pt-ear-up-l .6s ease-in-out 3}
+@keyframes pt-ear-up{0%,100%{transform:none}35%{transform:rotate(-5deg) scaleY(1.06)}70%{transform:rotate(24deg) scaleY(.93)}}@keyframes pt-ear-up-l{0%,100%{transform:none}35%{transform:rotate(5deg) scaleY(1.06)}70%{transform:rotate(-24deg) scaleY(.93)}}
+.me .p-duck .pb{animation:pt-waddle 7.5s ease-in-out infinite}
+@keyframes pt-waddle{0%,60%,96%,100%{transform:none}66%,78%,90%{transform:rotate(-5deg)}72%,84%{transform:rotate(5deg)}}
+.pet.tap .p-duck .beak{animation:pt-quack .36s ease-in-out 5}.pet.tap .p-duck .flap{animation:pt-beat .24s ease-in-out 8 alternate}.pet.tap .p-duck .ph{animation:pt-nod .36s ease-in-out 5}
+@keyframes pt-quack{50%{transform:scale(1.08,1.55)}}@keyframes pt-beat{from{transform:rotate(8deg)}to{transform:rotate(-34deg)}}@keyframes pt-nod{50%{transform:translateY(-3px) rotate(-3deg)}}
+.me .p-puppy .tail{animation:pt-tail .8s ease-in-out infinite}.me .p-puppy .lick{animation:pt-pant 1.1s ease-in-out infinite}
+@keyframes pt-pant{50%{transform:scaleY(1.35)}}
+.pet.tap .p-puppy .pb{animation:pt-joy .5s ease-in-out 3}.pet.tap .p-puppy .tail{animation:pt-tail .22s linear 8}.pet.tap .p-puppy .ear{animation:pt-flop .5s ease-in-out 3}.pet.tap .p-puppy .ear.l{animation:pt-flop-l .5s ease-in-out 3}
+@keyframes pt-joy{0%,100%{transform:none}25%{transform:translate(-3px,-7px) rotate(-5deg)}50%{transform:scale(1.05,.93)}75%{transform:translate(3px,-7px) rotate(5deg)}}
+@keyframes pt-flop{50%{transform:rotate(-26deg)}}@keyframes pt-flop-l{50%{transform:rotate(26deg)}}
+.me .p-hedgehog .snout{animation:pt-snout 5.2s ease-in-out infinite}
+@keyframes pt-snout{0%,50%,100%{transform:none}58%,74%,90%{transform:rotate(7deg)}66%,82%{transform:rotate(-2deg)}}
+.me .p-hedgehog .spikes{animation:pt-shiver 9s ease-in-out infinite}.me .p-hedgehog .face{animation:pt-peep 9s ease-in-out infinite}
+@keyframes pt-shiver{0%,80%,92%,100%{transform:none}83%,89%{transform:scale(1.04,1.05) rotate(-1.5deg)}86%{transform:scale(1.04,1.05) rotate(1.5deg)}}@keyframes pt-peep{0%,28%,48%,100%{transform:none}34%,42%{transform:translate(-3px,-1px)}}
+.pet.tap .p-hedgehog .face{animation:pt-hide 1.9s ease-in-out}.pet.tap .p-hedgehog .spikes{animation:pt-bristle 1.9s ease-in-out}.pet.tap .p-hedgehog .pb{animation:none}
+@keyframes pt-hide{0%,100%{transform:none}18%,52%{opacity:0;transform:translate(4px,4px) scale(.12)}66%,78%{transform:translate(4px,2px) scale(.72)}}
+@keyframes pt-bristle{0%,100%{transform:none}16%{transform:scale(1.1,1.12)}24%,32%{transform:scale(1.05,1.07) rotate(-3deg)}28%,36%{transform:scale(1.05,1.07) rotate(3deg)}50%{transform:scale(1.04)}}
+.me .p-owl .ph{animation:pt-owl 8s ease-in-out infinite}.me .p-owl .flap{animation:pt-ruffle 12s ease-in-out infinite}.me .p-owl .flap.l{animation-name:pt-ruffle-l}
+@keyframes pt-owl{0%,20%,45%,62%,90%,100%{transform:none}26%,39%{transform:rotate(-20deg)}68%,84%{transform:rotate(20deg)}}
+@keyframes pt-ruffle{0%,90%,100%{transform:none}92%,96%{transform:rotate(-16deg)}94%,98%{transform:rotate(-3deg)}}@keyframes pt-ruffle-l{0%,90%,100%{transform:none}92%,96%{transform:rotate(16deg)}94%,98%{transform:rotate(3deg)}}
+.pet.tap .p-owl .ph{animation:pt-wow 1.7s ease-in-out}.pet.tap .p-owl .flap{animation:pt-beat .26s ease-in-out 6 alternate}.pet.tap .p-owl .flap.l{animation-name:pt-beat-l}
+@keyframes pt-wow{0%,100%{transform:none}15%,65%{transform:scale(1.2)}40%{transform:scale(1.14)}}@keyframes pt-beat-l{from{transform:rotate(-8deg)}to{transform:rotate(34deg)}}
+.me .p-fox .tail{animation:pt-sweep 5s ease-in-out infinite}
+@keyframes pt-sweep{0%,100%{transform:rotate(-7deg)}35%{transform:rotate(13deg)}55%{transform:rotate(3deg)}70%{transform:rotate(12deg)}}
+.pet.tap .p-fox .pb{animation:pt-dive 1.4s ease-in-out}
+@keyframes pt-dive{0%,100%{transform:none}16%{transform:scale(1.08,.82)}42%{transform:translate(-3px,-25px) rotate(8deg) scale(.95,1.07)}60%{transform:translate(-9px,-12px) rotate(-15deg)}74%{transform:translate(-8px,2px) scale(1.1,.8)}88%{transform:translate(-4px,-3px)}}
+.pet.tap .p-redpanda .pb{animation:pt-stand 1.9s ease-in-out}.pet.tap .p-redpanda .raise{animation:pt-up 1.9s ease-in-out both}
+@keyframes pt-stand{0%,100%{transform:none}18%,82%{transform:scale(.96,1.13)}34%,66%{transform:scale(.96,1.13) rotate(-4deg)}50%{transform:scale(.96,1.13) rotate(4deg)}}
+@keyframes pt-up{0%,8%,92%,100%{opacity:0;transform:translateY(12px)}20%,80%{opacity:1;transform:none}}.raise{opacity:0}
+.me .p-axolotl .pb{animation:pt-water 6.4s ease-in-out infinite}
+@keyframes pt-water{0%,100%{transform:rotate(-2deg)}30%{transform:translateY(-3px) rotate(1deg)}55%{transform:rotate(2.4deg)}80%{transform:translateY(-2px)}}
+.me .p-axolotl .flap path{transform-box:view-box}.me .p-axolotl .flap{animation-duration:2.1s}
+:is(.me,.cheer) .p-axolotl .bubbles circle{animation:pt-bubble 5.1s var(--w,0s) ease-in infinite}
+@keyframes pt-bubble{0%{opacity:0;transform:translateY(16px) scale(.4)}20%{opacity:1}60%{transform:translate(3px,-6px)}90%{opacity:1}100%{opacity:0;transform:translate(-1px,-20px) scale(1.15)}}
+.p-axolotl circle{transform-box:fill-box;transform-origin:50% 50%}
+.pet.tap .p-axolotl .pb{animation:pt-swim 1.9s ease-in-out}.pet.tap .p-axolotl .tail{animation:pt-tail .36s ease-in-out 5}.pet.tap .p-axolotl .flap{animation:pt-flap .2s ease-in-out 9 alternate}.pet.tap .p-axolotl .flap.l{animation-name:pt-flap-l}
+@keyframes pt-swim{0%,100%{transform:none}12%{transform:scale(1.06,.9)}30%{transform:translate(-6px,-14px) rotate(-10deg)}50%{transform:translate(5px,-22px) rotate(9deg)}70%{transform:translate(-4px,-14px) rotate(-6deg)}88%{transform:translateY(-3px) rotate(2deg)}}
+.pet.tap .pops circle{animation:pt-pop 1.4s var(--w,0s) ease-out both}
+@keyframes pt-pop{0%{opacity:0;transform:scale(.3)}15%{opacity:1}80%{opacity:.9}100%{opacity:0;transform:translateY(-64px) scale(1.3)}}
+.me .p-panda .snack{animation:pt-munch 8s ease-in-out infinite}.me .p-panda .chew{animation:pt-chew 8s ease-in-out infinite}
+@keyframes pt-munch{0%,38%,74%,100%{transform:none}48%,62%{transform:translate(4px,5px) rotate(-66deg)}52%,58%{transform:translate(3px,5px) rotate(-72deg)}}
+@keyframes pt-chew{0%,48%,92%,100%{transform:none}52%,60%,68%,76%,84%{transform:scale(1.1,1.5)}56%,64%,72%,80%,88%{transform:scale(.9,.85)}}
+.pet.tap .p-panda .pb{animation:pt-sit 1.9s ease-in-out}.pet.tap .p-panda .ph{animation:pt-nod .38s ease-in-out 5}.pet.tap .p-panda .snack{animation:pt-feast 1.9s ease-in-out}.pet.tap .p-panda .chew{animation:pt-bite .19s ease-in-out 10}
+@keyframes pt-sit{0%,100%{transform:none}20%,60%{transform:translateY(-2px) rotate(-7deg)}40%,80%{transform:translateY(-2px) rotate(7deg)}}
+@keyframes pt-feast{0%,100%{transform:none}14%,40%,66%,84%{transform:translate(3px,5px) rotate(-72deg)}27%,53%,76%{transform:translate(6px,5px) rotate(-62deg)}}
+@keyframes pt-bite{50%{transform:scale(1.15,1.7)}}
+.pet.tap .p-panda .bits path{transform-box:fill-box;transform-origin:50% 50%;animation:pt-crumb .9s var(--w,0s) ease-in 2 both}
+@keyframes pt-crumb{0%{opacity:0;transform:scale(.5)}15%{opacity:1}35%{transform:translate(-3px,-7px) rotate(30deg)}100%{opacity:0;transform:translate(-8px,24px) rotate(80deg)}}
+.me .p-ghost .pb{animation:pt-fade 10s ease-in-out infinite}.me .p-ghost .arm{animation:pt-arm 2.2s ease-in-out infinite alternate}.me .p-ghost .arm.l{animation-name:pt-arm-l}
+@keyframes pt-fade{0%,55%,85%,100%{opacity:1}67%,74%{opacity:.28}}
+@keyframes pt-arm{from{transform:rotate(-6deg)}to{transform:rotate(16deg)}}@keyframes pt-arm-l{from{transform:rotate(6deg)}to{transform:rotate(-16deg)}}
+.pet.tap .p-ghost .pb{animation:pt-boo 1.8s ease-in-out}.pet.tap .p-ghost .mouth{animation:pt-mouth 1.8s ease-in-out}.pet.tap .p-ghost .arm{animation:pt-beat .3s ease-in-out 6 alternate}.pet.tap .p-ghost .arm.l{animation-name:pt-beat-l}
+@keyframes pt-boo{0%,100%{opacity:1;transform:none}20%,34%{opacity:0;transform:scale(.7)}46%,70%{opacity:1;transform:scale(1.26)}52%,64%{transform:scale(1.26) rotate(-3deg)}58%{transform:scale(1.26) rotate(3deg)}}
+@keyframes pt-mouth{0%,34%,86%,100%{transform:none}46%,72%{transform:scale(1.5,1.9)}}
+.me .p-starcat .moon{animation:pt-moon 4.5s ease-in-out infinite}.me .p-starcat .shoot{animation:pt-shoot 9s 2s ease-in infinite}
+@keyframes pt-moon{50%{transform:scale(1.14) rotate(-10deg)}}
+@keyframes pt-shoot{0%,86%{opacity:0;transform:translate(8px,-4px)}89%{opacity:1}96%{opacity:.8}100%{opacity:0;transform:translate(-78px,34px)}}
+.pet.tap .draw{stroke-dasharray:1;animation:pt-draw 1.9s ease-out both}.pet.tap .nodes{animation:pt-show 1.9s both}
+@keyframes pt-draw{0%{opacity:1;stroke-dashoffset:1}60%,80%{opacity:1;stroke-dashoffset:0}100%{opacity:0;stroke-dashoffset:0}}@keyframes pt-show{0%,100%{opacity:0}40%,80%{opacity:1}}
+.pet.tap .p-starcat .pb{animation:pt-hover 1.9s ease-in-out}
+@keyframes pt-hover{0%,100%{transform:none}30%,70%{transform:translateY(-8px)}50%{transform:translateY(-11px)}}
+.me .p-unicorn .pmane{animation:pt-mane 3s ease-in-out infinite}.me .p-unicorn .gleam{transform-box:fill-box;transform-origin:50% 50%;animation:pt-gleam 6s ease-in-out infinite}
+@keyframes pt-mane{0%,100%{transform:rotate(1.5deg)}50%{transform:rotate(-6deg) scaleY(1.03)}}
+@keyframes pt-gleam{0%,68%,90%,100%{opacity:0;transform:scale(.2)}78%{opacity:1;transform:scale(1.1)}}
+.pet.tap .arc path{stroke-dasharray:1;animation:pt-draw 1.9s ease-out both}
+.pet.tap .p-unicorn .pb>:not(.fx){transform-box:view-box}.pet.tap .p-unicorn .pb{animation:pt-hover 1.9s ease-in-out}.pet.tap .p-unicorn .ph{animation:pt-toss 1.9s ease-in-out}
+@keyframes pt-toss{0%,100%{transform:none}25%,60%{transform:rotate(-13deg)}42%,78%{transform:rotate(7deg)}}
+.me .p-dragon .dtail{animation:pt-tail 3.2s ease-in-out infinite}.p-dragon .smoke circle{transform-box:fill-box;transform-origin:50% 50%}
+.me .p-dragon .smoke circle{animation:pt-smoke 7s var(--w,0s) ease-out infinite}
+@keyframes pt-smoke{0%,70%{opacity:0;transform:scale(.4)}76%{opacity:.85}100%{opacity:0;transform:translateY(-24px) scale(2.1)}}
+.pet.tap .p-dragon .pb{animation:pt-roar 1.9s ease-in-out}.pet.tap .p-dragon .ph{animation:none}.pet.tap .p-dragon .fire{animation:pt-fire 1.9s ease-in-out both}.pet.tap .p-dragon .flap{animation:pt-beat .3s ease-in-out 6 alternate}.pet.tap .p-dragon .flap.l{animation-name:pt-beat-l}
+@keyframes pt-roar{0%,100%{transform:none}18%{transform:rotate(7deg) scale(1.03,1.05)}32%,78%{transform:rotate(-5deg) scale(1.04,.97)}}
+@keyframes pt-fire{0%,24%{opacity:0;transform:scale(.05)}34%{opacity:1;transform:scale(1.1,.9)}42%,58%,74%{opacity:1;transform:scale(1,1.15)}50%,66%{opacity:1;transform:scale(1.18,.92)}88%,100%{opacity:0;transform:scale(.1)}}
+.me .p-aitvaras .tail{animation:none}.me .p-aitvaras .flame{animation:pt-flame 1s ease-in-out infinite alternate}.me .p-aitvaras .f2{animation-duration:.7s}.me .p-aitvaras .f3{animation-duration:.5s}
+@keyframes pt-flame{from{transform:rotate(-2deg) scale(.97,.95)}to{transform:rotate(4deg) scale(1.04,1.09)}}
+.me .p-aitvaras .ph{animation:pt-peck 7s ease-in-out infinite}
+@keyframes pt-peck{0%,40%,70%,100%{transform:none}46%,58%{transform:rotate(-13deg) translateY(2px)}52%,64%{transform:rotate(-2deg)}}
+.me .p-aitvaras .ducat{animation:pt-coin 7s ease-in-out infinite}
+@keyframes pt-coin{0%,58%,72%,100%{transform:none}65%{transform:translateY(-13px)}}
+.pet.tap .coins circle{animation:pt-rain 1.35s var(--w,0s) ease-in both}
+@keyframes pt-rain{0%{opacity:0;transform:translateY(-84px)}12%{opacity:1}62%{opacity:1;transform:none}76%{transform:translateY(-9px)}88%{opacity:1;transform:none}100%{opacity:0}}
+.pet.tap .p-aitvaras .wing{animation:pt-beat .24s ease-in-out 8 alternate}.pet.tap .p-aitvaras .pb{animation:pt-jump .65s ease-in-out 3}.pet.tap .p-aitvaras .flame{animation-duration:.2s}.pet.tap .p-aitvaras .fx{opacity:1}
+.me .p-phoenix .flap{animation:pt-soar 1.1s ease-in-out infinite alternate}.me .p-phoenix .flap.l{animation-name:pt-soar-l}
+@keyframes pt-soar{from{transform:rotate(16deg) scaleY(.94)}to{transform:rotate(-17deg)}}@keyframes pt-soar-l{from{transform:rotate(-16deg) scaleY(.94)}to{transform:rotate(17deg)}}
+.me .p-phoenix .ftail{animation:pt-ftail .9s ease-in-out infinite alternate}.me .p-phoenix .crest{animation:pt-ftail .6s ease-in-out infinite alternate}
+@keyframes pt-ftail{from{transform:rotate(-4deg)}to{transform:rotate(4deg) scaleY(1.12)}}
+.me .p-phoenix .embers{opacity:1}.me .p-phoenix .embers circle{animation:pt-ember 3.4s var(--w,0s) ease-out infinite}
+@keyframes pt-ember{0%{opacity:0;transform:none}20%{opacity:1}100%{opacity:0;transform:translate(5px,-46px)}}
+.pet.tap .p-phoenix .pb{animation:none}.pet.tap .p-phoenix .bird{animation:pt-reborn 1.95s ease-in-out}.pet.tap .p-phoenix .blaze{animation:pt-blaze 1.95s ease-in-out both}
+@keyframes pt-reborn{0%,100%{opacity:1;transform:none}22%{opacity:1;transform:scale(1.05,.9)}38%,52%{opacity:0;transform:scale(.1)}72%{opacity:1;transform:translateY(-9px) scale(1.16)}}
+@keyframes pt-blaze{0%{opacity:0;transform:scale(.2,.05)}22%{opacity:1;transform:scale(.9,.95)}32%,48%{opacity:1;transform:scale(1.02,1.1)}40%{transform:scale(1.08,.98)}58%{opacity:1;transform:scale(.7,.4)}72%,100%{opacity:0;transform:scale(1.2,.05)}}
+}
