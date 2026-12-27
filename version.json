@@ -1,17 +1,17 @@
 {
-  "code": 18,
-  "name": "0.18",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.18.apk",
+  "code": 19,
+  "name": "0.19",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.19.apk",
   "news": {
     "en": [
-      "Challenges now have time limits: choose how long a friend has to accept and to finish",
-      "New challenge: time without the phone, with a countdown. Calls don't count",
-      "You hear when a friend finishes your challenge or doesn't manage it, also as a notification if reminders are on"
+      "15 places for your quests to lead through, and maps that keep changing the more you play",
+      "Pets have habits of their own. Tap yours and see what it does",
+      "Tap someone in your group to see their profile and pet. In My profile you choose what others see of yours"
     ],
     "lt": [
-      "Iššūkiai dabar turi laiką: pasirink, per kiek draugas turi priimti ir įveikti",
-      "Naujas iššūkis: laikas be telefono su atgaliniu laikmačiu. Skambučiai nesiskaito",
-      "Sužinosi, kai draugas įveikia tavo iššūkį arba jam nepavyksta. Jei priminimai įjungti, gausi ir pranešimą"
+      "15 vietų, per kurias veda tavo žygiai, ir žemėlapiai, kurie keičiasi tau žaidžiant",
+      "Augintiniai turi savų įpročių. Paliesk savąjį ir pamatysi, ką jis daro",
+      "Paliesk žmogų grupėje ir pamatysi jo profilį bei augintinį. Skiltyje „Mano profilis“ pasirinksi, ką apie tave mato kiti"
     ]
   }
 }
