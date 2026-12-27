@@ -235,6 +235,7 @@ dialog.update .points{margin-bottom:18px}dialog.update .hp{margin:18px auto 6px}
 .air-city i{top:88%;opacity:0;background:#ffd27a;box-shadow:0 0 10px 3px #ff9a3c99;animation:ember 14s var(--w) linear infinite}@keyframes ember{12%{opacity:.95}70%{opacity:.7}100%{opacity:0;transform:translate(26px,-330px)}}
 .air-dunes i{top:calc(62% + var(--y)*.35);height:2px;width:26px;opacity:0;background:#fff3cf;animation:sand 6s var(--w) linear infinite}@keyframes sand{0%{transform:translateX(-60px)}35%{opacity:.6}100%{opacity:0;transform:translateX(170px)}}
 }
+.pays small{display:block}.ahead{margin:4px 0 8px}.ahead div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}.ahead div:last-child{border:0}.ahead dd{margin:0;font-weight:700}
 body{padding:env(safe-area-inset-top,0) env(safe-area-inset-right,0) 0 env(safe-area-inset-left,0)}
 dialog{padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
 #install{position:fixed;inset:0;z-index:8;overflow-y:auto;background:var(--bg);padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
