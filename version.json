@@ -1,17 +1,17 @@
 {
-  "code": 9,
-  "name": "0.9",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.9.apk",
+  "code": 10,
+  "name": "0.10",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.10.apk",
   "news": {
     "en": [
-      "A short guide to how the game works, also in Settings",
-      "An optional intro quest: three quick steps and an easy boss",
-      "No more blank space under the page after closing the list of quests"
+      "Abandon a quest you no longer want: its XP and coins are frozen until you come back",
+      "Or delete it, and its XP and coins go too",
+      "New versions are found sooner"
     ],
     "lt": [
-      "Trumpas paaiškinimas, kaip veikia žaidimas. Jį rasi ir nustatymuose",
-      "Įvadinis žygis, jei norėsi: trys greiti žingsniai ir lengvas bosas",
-      "Uždarius žygių sąrašą, puslapio apačioje nebelieka tuščios vietos"
+      "Gali palikti žygį, kurio nebenori: jo XP ir monetos bus įšaldyti, kol grįši",
+      "Arba gali jį ištrinti, tada dings ir jo XP bei monetos",
+      "Programėlė greičiau pastebi naujas versijas"
     ]
   }
 }
