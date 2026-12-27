@@ -1,5 +1,5 @@
 
-.fx,.smoke circle,.shoot,.gleam,.embers{opacity:0}
+.fx,.smoke circle,.shoot,.gleam,.embers,.so-side,.so-paw{opacity:0}
 .me .pet-art,.cheer .pet-art{overflow:visible}
 .pet.tap .fx{opacity:1}.pet.tap .p-phoenix .fx{opacity:.55}
 @media(prefers-reduced-motion:no-preference){
@@ -82,6 +82,47 @@
 @keyframes pt-bite{50%{transform:scale(1.15,1.7)}}
 .pet.tap .p-panda .bits path{transform-box:fill-box;transform-origin:50% 50%;animation:pt-crumb .9s var(--w,0s) ease-in 2 both}
 @keyframes pt-crumb{0%{opacity:0;transform:scale(.5)}15%{opacity:1}35%{transform:translate(-3px,-7px) rotate(30deg)}100%{opacity:0;transform:translate(-8px,24px) rotate(80deg)}}
+.me .p-stoat :is(.so-hip,.so-trunk,.so-rump,.so-neck,.so-head,.so-arm,.so-far,.so-hind,.so-tail,.so-chest,.so-bib,.so-belly,.so-over,.so-paw,.so-face,.so-side,.so-turn,.so-all){animation:var(--idle) 14s ease-in-out infinite}
+.pet.tap .p-stoat :is(.so-hip,.so-trunk,.so-rump,.so-neck,.so-head,.so-arm,.so-far,.so-hind,.so-tail,.so-chest,.so-bib,.so-belly,.so-over,.so-paw,.so-face,.so-side,.so-turn,.so-all){animation:var(--idle) 14s ease-in-out infinite,var(--tap) 1.9s ease-in-out}
+.p-stoat .so-hip{--idle:pt-so-hip;--tap:pt-so-hip-tap}
+@keyframes pt-so-hip{0%,47%,94%,100%{transform:none}53%,88%{transform:translate(6px,-7px)}}@keyframes pt-so-hip-tap{15%,80%{transform:translate(6px,-7px)}}
+.p-stoat .so-trunk{--idle:pt-so-trunk;--tap:pt-so-trunk-tap}
+@keyframes pt-so-trunk{0%,8%,38%,43%,94%,100%{transform:none}14%,20%{transform:rotate(-4deg)}27%,33%{transform:rotate(4deg)}47%{transform:rotate(3deg)}53%{transform:rotate(-85deg)}54.5%,88%{transform:rotate(-82deg)}}@keyframes pt-so-trunk-tap{15%,80%{transform:rotate(-82deg)}}
+.p-stoat .so-rump{--idle:pt-so-rump;--tap:pt-so-rump-tap}
+@keyframes pt-so-rump{0%,47%,94%,100%{transform:none}53%,88%{transform:rotate(-60deg)}}@keyframes pt-so-rump-tap{15%,80%{transform:rotate(-60deg)}}
+.p-stoat .so-neck{--idle:pt-so-neck;--tap:pt-so-neck-tap}
+@keyframes pt-so-neck{0%,8%,38%,43%,94%,100%{transform:none}14%,20%{transform:rotate(-5deg)}27%,33%{transform:rotate(5deg)}47%{transform:rotate(-4deg)}53%{transform:rotate(70deg)}55%,64%,80%,88%{transform:rotate(78deg)}67%,71%,75%{transform:rotate(24deg)}69%,73%{transform:rotate(30deg)}77%{transform:rotate(26deg)}}@keyframes pt-so-neck-tap{15%,80%{transform:rotate(78deg)}}
+.p-stoat .so-head{--idle:pt-so-head;--tap:pt-so-head-tap}
+@keyframes pt-so-head{0%,8%,38%,47%,94%,100%{transform:none}14%,20%{transform:rotate(-3deg)}27%,33%{transform:rotate(3deg)}50%{transform:rotate(-8deg)}54%,64%,80%{transform:rotate(4deg)}67%,71%,75%{transform:rotate(26deg)}69%,73%,77%{transform:rotate(20deg)}84%{transform:rotate(12deg)}88%{transform:rotate(4deg)}}@keyframes pt-so-head-tap{15%,80%{transform:rotate(4deg)}}
+.p-stoat .so-arm{--idle:pt-so-arm;--tap:pt-so-arm-tap}
+@keyframes pt-so-arm{0%,47%,94%,100%{transform:none}53%,88%{transform:rotate(82deg) scale(1,1.2)}}@keyframes pt-so-arm-tap{15%,80%{transform:rotate(82deg) scale(1,1.2)}}
+.p-stoat .so-far{--idle:pt-so-far;--tap:pt-so-far-tap}
+@keyframes pt-so-far{0%,47%,94%,100%{transform:none}53%,88%{transform:rotate(62deg) scale(1,1.32)}}@keyframes pt-so-far-tap{15%,80%{transform:rotate(62deg) scale(1,1.32)}}
+.p-stoat .so-hind{--idle:pt-so-hind;--tap:pt-so-hind-tap}
+@keyframes pt-so-hind{0%,47%,94%,100%{transform:none}53%,88%{transform:translate(8px,0)}}@keyframes pt-so-hind-tap{15%,80%{transform:translate(8px,0)}}
+.p-stoat .so-tail{--idle:pt-so-tail;--tap:pt-so-tail-tap}
+@keyframes pt-so-tail{0%,47%,94%,100%{transform:none}53%,88%{transform:translate(4px,-9px) rotate(-38deg)}}@keyframes pt-so-tail-tap{15%,80%{transform:translate(4px,-9px) rotate(-38deg)}}
+.p-stoat .so-chest{--idle:pt-so-chest;--tap:pt-so-chest-tap}
+@keyframes pt-so-chest{0%,47%,94%,100%{transform:none}53%,88%{transform:translate(-2.2px,-2.2px)}}@keyframes pt-so-chest-tap{15%,80%{transform:translate(-2.2px,-2.2px)}}
+.p-stoat .so-bib{--idle:pt-so-bib;--tap:pt-so-bib-tap}
+@keyframes pt-so-bib{0%,47%,94%,100%{transform:none}53%,88%{transform:translate(-2.8px,-2.8px) scale(.9)}}@keyframes pt-so-bib-tap{15%,80%{transform:translate(-2.8px,-2.8px) scale(.9)}}
+.p-stoat .so-belly{--idle:pt-so-belly;--tap:pt-so-belly-tap}
+@keyframes pt-so-belly{0%,47%,94%,100%{transform:none}53%,88%{transform:translate(-2.8px,0) scale(.9,1)}}@keyframes pt-so-belly-tap{15%,80%{transform:translate(-2.8px,0) scale(.9,1)}}
+.p-stoat .so-over{--idle:pt-so-over;--tap:pt-so-over-tap}
+@keyframes pt-so-over{0%,47%,94%,100%{opacity:1}49.5%,91.5%{opacity:0}}@keyframes pt-so-over-tap{7%,88%{opacity:0}}
+.p-stoat .so-paw{--idle:pt-so-paw;--tap:pt-so-paw-tap}
+@keyframes pt-so-paw{0%,49%,92%,100%{opacity:0}51%,90%{opacity:1}}@keyframes pt-so-paw-tap{13%,82%{opacity:1}}
+.p-stoat .so-face{--idle:pt-so-face;--tap:pt-so-face-tap}
+@keyframes pt-so-face{0%,44%,97%,100%{transform:none}45.7%,95.3%{transform:translate(-3px,0) scale(.86,1)}47%,94%{transform:translate(-2px,3px) scale(.5,.6)}}@keyframes pt-so-face-tap{11%,84%{transform:translate(-2px,3px) scale(.5,.6)}}
+.p-stoat .so-side{--idle:pt-so-side;--tap:pt-so-side-tap}
+@keyframes pt-so-side{0%,45.3%,95.7%,100%{opacity:0;transform:translate(3px,0) scale(.86,1)}45.8%,95.2%{opacity:1;transform:translate(3px,0) scale(.86,1)}47%,94%{opacity:1;transform:none}}@keyframes pt-so-side-tap{4%,94%{opacity:1;transform:translate(3px,0) scale(.86,1)}11%,84%{opacity:1;transform:none}}
+.p-stoat .so-turn{--idle:pt-so-turn;--tap:pt-so-turn-tap}
+@keyframes pt-so-turn{0%,44%,97%,100%{transform:none}45.7%,95.3%{transform:translate(-4.5px,0)}46.3%,94.7%{transform:translate(-5px,0)}}@keyframes pt-so-turn-tap{7%,88%{transform:translate(-5px,0)}}
+.p-stoat .so-all{--idle:pt-so-all;--tap:pt-so-all-tap}
+@keyframes pt-so-all{0%,47%,52.8%,57%,83%,88%,94%,100%{transform:none}48%,53.8%{transform:translate(0,.4px) scale(1.03,.96)}50%,91%{transform:translate(0,-3px)}58.5%{transform:translate(-3px,-7px) rotate(5deg)}60%,80%{transform:translate(-5px,0)}81.5%{transform:translate(-2px,-6px) rotate(-4deg)}}@keyframes pt-so-all-tap{15%{transform:none}25%{transform:translate(-5px,-14px) rotate(9deg)}35%{transform:translate(-8px,0) rotate(-3deg)}45%{transform:translate(-1px,-16px) rotate(-10deg)}55%{transform:translate(5px,0) rotate(3deg)}65%{transform:translate(1px,-12px) rotate(8deg)}75%,82%{transform:none}}
+.me .p-stoat .tail{animation:pt-tail 2.6s ease-in-out infinite}
+.pet.tap .p-stoat .coat{animation:pt-coat 1.9s ease-in-out both}
+@keyframes pt-coat{0%,18%{opacity:0}32%,72%{opacity:1}94%,100%{opacity:0}}
 .me .p-ghost .pb{animation:pt-fade 10s ease-in-out infinite}.me .p-ghost .arm{animation:pt-arm 2.2s ease-in-out infinite alternate}.me .p-ghost .arm.l{animation-name:pt-arm-l}
 @keyframes pt-fade{0%,55%,85%,100%{opacity:1}67%,74%{opacity:.28}}
 @keyframes pt-arm{from{transform:rotate(-6deg)}to{transform:rotate(16deg)}}@keyframes pt-arm-l{from{transform:rotate(6deg)}to{transform:rotate(-16deg)}}
