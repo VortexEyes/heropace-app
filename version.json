@@ -1,17 +1,17 @@
 {
-  "code": 17,
-  "name": "0.17",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.17.apk",
+  "code": 18,
+  "name": "0.18",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.18.apk",
   "news": {
     "en": [
-      "Try on any outfit, hat, animal or background before you buy it",
-      "New photos take less space, and Settings shows how much, with a way to delete old ones",
-      "Got a gift code? Enter it in Settings"
+      "Challenges now have time limits: choose how long a friend has to accept and to finish",
+      "New challenge: time without the phone, with a countdown. Calls don't count",
+      "You hear when a friend finishes your challenge or doesn't manage it, also as a notification if reminders are on"
     ],
     "lt": [
-      "Prieš perkant galima pasimatuoti bet kokią aprangą, kepurę, gyvūną ar foną",
-      "Naujos nuotraukos užima mažiau vietos, o nustatymuose matysi kiek ir galėsi ištrinti senas",
-      "Turi dovanos kodą? Įvesk jį nustatymuose"
+      "Iššūkiai dabar turi laiką: pasirink, per kiek draugas turi priimti ir įveikti",
+      "Naujas iššūkis: laikas be telefono su atgaliniu laikmačiu. Skambučiai nesiskaito",
+      "Sužinosi, kai draugas įveikia tavo iššūkį arba jam nepavyksta. Jei priminimai įjungti, gausi ir pranešimą"
     ]
   }
 }
