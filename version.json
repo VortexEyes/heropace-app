@@ -1,15 +1,17 @@
 {
-  "code": 11,
-  "name": "0.11",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.11.apk",
+  "code": 12,
+  "name": "0.12",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.12.apk",
   "news": {
     "en": [
-      "Journal photos stay hidden until you tap Show photo",
-      "Without AI, the game now says that nobody checks your answer, and offers to add it"
+      "From now on Heropace updates itself: tap Update, with no file to look for",
+      "No update files are left on your phone",
+      "The first time, Android asks you to allow it"
     ],
     "lt": [
-      "Dienoraščio nuotraukos paslėptos, kol bakstelėsi „Rodyti nuotrauką“",
-      "Jei DI išjungtas, žaidimas pasako, kad atsakymo niekas netikrina, ir pasiūlo jį pridėti"
+      "Nuo šiol Heropace atsinaujina pati: bakstelėk „Atnaujinti“ ir failo ieškoti nebereikės",
+      "Telefone nebelieka atnaujinimo failų",
+      "Pirmą kartą „Android“ paprašys tai leisti"
     ]
   }
 }
