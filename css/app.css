@@ -94,7 +94,7 @@ nav button{flex:1;flex-direction:column;gap:2px;font-size:14px;min-height:62px;p
 .settings{max-width:640px;margin:auto;padding-inline:16px}.settings .top{justify-content:flex-start;gap:4px;margin-left:-10px}
 .box{background:var(--tint);border-radius:18px;padding:16px;margin-top:14px}.box h2{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:27px}.box h2 .ico{width:26px;height:26px;color:var(--route)}.box label:first-of-type{margin-top:0}.box p+p{margin-top:8px}.box p+label:not(.plain){margin-top:14px}.box .plain{background:var(--bg)}.box>button{margin-top:12px}.box a{color:var(--route)}
 .fit{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-items:end}.fit input{width:100%;min-width:0}.box .fit label{margin-top:12px}.box .check{margin-top:14px}.felt{justify-content:center;margin-bottom:10px}
-.pick{display:flex;flex-wrap:wrap;gap:8px}.pick button{flex:1;background:var(--bg);min-height:48px}.settings>.danger{margin:16px auto 0;display:flex}
+.box .pick{display:flex;flex-wrap:wrap;gap:8px}.box .pick button{flex:1;background:var(--bg);min-height:48px}.settings>.danger{margin:16px auto 0;display:flex}
 .dots{display:flex;flex-wrap:wrap;gap:6px}.dots button{width:44px;height:44px;padding:0;border-radius:50%;background:none!important}.dots button::before{content:"";width:32px;height:32px;border-radius:50%;background:var(--dot);border:2px solid #0002}.dots [aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--ink)}.looks p{font-weight:700;margin:16px 0 6px}
 claude-share{display:block;margin-top:10px}
 .backup{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
@@ -126,6 +126,18 @@ dialog.sure,dialog.restore{height:auto;margin:auto;width:min(calc(100% - 32px),4
 button:disabled{cursor:default}.wait{color:var(--soft);white-space:nowrap}.big:disabled{background:var(--tint);color:var(--soft)}.log .mytext{font-size:16px}.goal+.fine{text-align:center}
 .fixes .link{margin:4px 0 0 -14px;font-size:15.5px}.done .fixes,.done .note{text-align:left}
 .check{display:flex;gap:12px;align-items:flex-start;cursor:pointer}.check input{width:26px;height:26px;flex:none;margin:0;accent-color:var(--btn)}.check small{display:block;font-weight:400;margin-top:2px}
+.tour .poster,.tour-art{height:min(30vh,250px);min-height:150px;margin:12px -16px 20px}.tour .poster{overflow:hidden}
+.tour-art{background:var(--sea);color:#fff;display:flex;justify-content:center;align-items:center;gap:14px;padding:16px;overflow:hidden}
+.tour-art.arena{flex-direction:column;gap:4px}.tour-art.arena .boss-art{width:auto;height:72%;margin:0}
+.tour h1{font-size:36px}.tour p+p,.tour h1+p{margin-top:10px}.tour section h2{margin:0 0 6px}.tour section{margin-bottom:34px}.tour section .poster,.tour section .tour-art{height:180px;margin-bottom:14px}
+@media(max-height:620px){.tour .poster-boss{width:32%}.tour .in{padding-bottom:12px}.tour .poster,.tour-art{min-height:0;height:125px;margin-bottom:14px}}
+.tour-top{justify-content:space-between;min-height:44px;margin:0!important}.tour-top .link{margin:0 -14px 0 0}.steps{display:flex;gap:6px;margin:0!important}.steps i{width:24px;height:7px;border-radius:4px;background:var(--line)}.steps .on{background:var(--route)}
+.way-art{position:relative;background:light-dark(#a9dcae,#113c3c);color:#13303a;gap:clamp(6px,3vw,26px)}.way-art::before{content:"";position:absolute;left:0;right:22%;top:50%;height:10px;margin-top:-5px;background:linear-gradient(90deg,var(--route) 52%,light-dark(#f7f3d6,#2f6b66) 0)}
+.way-art i{position:relative;flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font:800 21px/1 var(--head);background:#fffdf0;border:3px solid #5a9b72}.way-art .ok{background:var(--btn);border-color:var(--btn);color:#fff}.way-art .now{background:var(--gold);border-color:#13303a;width:52px;height:52px}.way-art .boss-art{position:relative;width:min(27%,130px);flex:none}
+.prize-art{background:var(--gold);color:#3b2a00;gap:18px}.prize-art .hero-art{height:100%;width:auto}.prize-art p{display:grid;gap:10px;margin:0!important}.prize-art b{font:800 32px/1 var(--head);display:flex;align-items:center;gap:6px}.prize-art .coin{width:28px;height:28px}
+.tour-art .week{width:min(100%,360px);margin:0;gap:10px}.tour-art .week li{color:#fff;font-weight:700}.tour-art .week .on i{background:var(--btn)}.tour-art .week .free i{background:var(--gold)}
+.team-art{gap:4px;align-items:flex-end;padding-bottom:8px}.team-art .hero-art{height:80%;width:auto}.team-art .hero-art:nth-child(2){height:100%}
+.safe-art{gap:22px}.safe-art .ico{width:76px;height:76px}.safe-art .ico:nth-child(2){width:32px;transform:scaleX(-1)}.safe-art .ico:last-child{color:var(--gold)}
 .hit svg{width:96px;margin:14px auto 0}
 @media(prefers-reduced-motion:no-preference){
 .blink,.eye,.head,.tail,.boss-art,.hero-art,.pet-art{transform-box:fill-box}
