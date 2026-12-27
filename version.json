@@ -1,17 +1,17 @@
 {
-  "code": 8,
-  "name": "0.8",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.8.apk",
+  "code": 9,
+  "name": "0.9",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.9.apk",
   "news": {
     "en": [
-      "Joining a group now ends with a clear confirmation",
-      "See every member of a group with their place",
-      "The game tells you when someone new joins your group"
+      "A short guide to how the game works, also in Settings",
+      "An optional intro quest: three quick steps and an easy boss",
+      "No more blank space under the page after closing the list of quests"
     ],
     "lt": [
-      "Prisijungus prie grupės dabar matysi aiškų patvirtinimą",
-      "Grupėje matysi visus narius ir jų vietas",
-      "Žaidimas praneš, kai prie tavo grupės prisijungs naujas narys"
+      "Trumpas paaiškinimas, kaip veikia žaidimas. Jį rasi ir nustatymuose",
+      "Įvadinis žygis, jei norėsi: trys greiti žingsniai ir lengvas bosas",
+      "Uždarius žygių sąrašą, puslapio apačioje nebelieka tuščios vietos"
     ]
   }
 }
