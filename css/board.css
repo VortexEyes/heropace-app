@@ -14,3 +14,6 @@
 .groups>.danger{margin:14px 0 0 -14px}input.code{text-transform:uppercase;letter-spacing:.06em}p.code{font:800 58px/1 var(--head);letter-spacing:.03em;text-align:center;background:var(--sea);color:#fff;border-radius:16px;padding:24px 8px;margin:18px 0;user-select:all}
 dialog.grOut{height:fit-content;margin:auto;width:min(calc(100% - 32px),480px);border-radius:20px}dialog.grOut h1{font-size:28px}
 @media(max-width:380px){nav button{font-size:13px}}
+#nav-groups{position:relative}#nav-groups.news::after{content:"";position:absolute;top:8px;left:calc(50% + 11px);width:11px;height:11px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 2px var(--bg)}
+.grIn .in{text-align:center}.grIn .big{margin-top:24px}
+@media(min-width:820px){#nav-groups.news::after{left:46px}}
