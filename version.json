@@ -1,17 +1,15 @@
 {
-  "code": 10,
-  "name": "0.10",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.10.apk",
+  "code": 11,
+  "name": "0.11",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.11.apk",
   "news": {
     "en": [
-      "Abandon a quest you no longer want: its XP and coins are frozen until you come back",
-      "Or delete it, and its XP and coins go too",
-      "New versions are found sooner"
+      "Journal photos stay hidden until you tap Show photo",
+      "Without AI, the game now says that nobody checks your answer, and offers to add it"
     ],
     "lt": [
-      "Gali palikti žygį, kurio nebenori: jo XP ir monetos bus įšaldyti, kol grįši",
-      "Arba gali jį ištrinti, tada dings ir jo XP bei monetos",
-      "Programėlė greičiau pastebi naujas versijas"
+      "Dienoraščio nuotraukos paslėptos, kol bakstelėsi „Rodyti nuotrauką“",
+      "Jei DI išjungtas, žaidimas pasako, kad atsakymo niekas netikrina, ir pasiūlo jį pridėti"
     ]
   }
 }
