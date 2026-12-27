@@ -93,6 +93,7 @@ nav button{flex:1;flex-direction:column;gap:2px;font-size:14px;min-height:62px;p
 .toearn{display:grid;margin-top:6px}.toearn li{display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:2px solid var(--line)}.toearn li:last-child{border:0}.toearn .medal{width:48px;flex:none}.toearn .medal.dim{opacity:.55}.toearn div{flex:1;display:grid}.count{display:flex;align-items:center;gap:10px;margin-top:4px}.count .bar{flex:1;height:7px}
 .settings{max-width:640px;margin:auto;padding-inline:16px}.settings .top{justify-content:flex-start;gap:4px;margin-left:-10px}
 .box{background:var(--tint);border-radius:18px;padding:16px;margin-top:14px}.box h2{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:27px}.box h2 .ico{width:26px;height:26px;color:var(--route)}.box label:first-of-type{margin-top:0}.box p+p{margin-top:8px}.box p+label:not(.plain){margin-top:14px}.box .plain{background:var(--bg)}.box>button{margin-top:12px}.box a{color:var(--route)}
+.fit{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-items:end}.fit input{width:100%;min-width:0}.box .fit label{margin-top:12px}.box .check{margin-top:14px}.felt{justify-content:center;margin-bottom:10px}
 .pick{display:flex;flex-wrap:wrap;gap:8px}.pick button{flex:1;background:var(--bg);min-height:48px}.settings>.danger{margin:16px auto 0;display:flex}
 .dots{display:flex;flex-wrap:wrap;gap:6px}.dots button{width:44px;height:44px;padding:0;border-radius:50%;background:none!important}.dots button::before{content:"";width:32px;height:32px;border-radius:50%;background:var(--dot);border:2px solid #0002}.dots [aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--ink)}.looks p{font-weight:700;margin:16px 0 6px}
 claude-share{display:block;margin-top:10px}
@@ -186,6 +187,7 @@ textarea[data-grow]{resize:none;overflow:hidden}
 @media(min-width:820px){.stage.pin{top:calc(var(--see) - var(--h) + 64px)}}
 @media(max-height:520px){.stage.pin,.making .poster{position:relative;top:0}}
 .shots{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;position:relative}.photo .shots label.plain{margin:0}
+.looks .chips{margin-bottom:10px}.looks .chips button{flex:1}
 body{padding:env(safe-area-inset-top,0) env(safe-area-inset-right,0) 0 env(safe-area-inset-left,0)}
 dialog{padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
 #install{position:fixed;inset:0;z-index:8;overflow-y:auto;background:var(--bg);padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
