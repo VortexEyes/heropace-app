@@ -1,9 +1,19 @@
 {
-  "code": 2,
-  "name": "0.2",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.2.apk",
+  "code": 3,
+  "name": "0.3",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.3.apk",
   "news": {
-    "en": ["Stricter and faster checks", "The boss reacts while you wait", "Tidying steps ask for a photo", "The app tells you when there is a new version"],
-    "lt": ["Griežtesnis ir greitesnis tikrinimas", "Kol lauki, bosas nenustygsta vietoje", "Tvarkymosi užduotims reikia nuotraukos", "Programėlė praneša apie naują versiją"]
+    "en": [
+      "The map grows as you finish small quests: new things and buildings appear along the way",
+      "Beaten bosses leave statues on every map",
+      "The more bosses you beat, the more the land changes",
+      "A few easter eggs are hidden in the game. Can you find them?"
+    ],
+    "lt": [
+      "Žemėlapis auga su kiekviena įveikta užduotimi: prie kelio atsiranda naujų dalykų ir pastatų",
+      "Nugalėti bosai palieka statulas visuose žemėlapiuose",
+      "Kuo daugiau bosų nugalėsi, tuo labiau keisis kraštas",
+      "Žaidime paslėpta staigmenų. Ar jas rasi?"
+    ]
   }
 }
