@@ -19,3 +19,5 @@ dialog.grOut{height:fit-content;margin:auto;width:min(calc(100% - 32px),480px);b
 @media(min-width:820px){#nav-groups.news::after{left:46px}}
 .wins li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:2px solid var(--line)}.wins .hero-art{width:52px;flex:none}.wins li>div{flex:1;display:grid;min-width:0;overflow-wrap:anywhere}.wins strong{line-height:1.2}.wins button{flex:none}.wins .by{color:var(--route);font-weight:600}
 .winTell .q{margin-top:22px}.winTell .chips{justify-content:center}
+.dares li{align-items:flex-start}.dares .row{margin-top:8px;justify-content:flex-start}.dares .chips{margin-top:8px}.dares+button{margin-top:14px}.dares .said{background:var(--tint);border-radius:12px;padding:6px 12px;margin-top:8px;justify-self:start}.dares .said.own{background:none;padding-inline:0;color:var(--soft)}
+.dareNew .chips button{text-align:left}.dareWon{text-align:center}
