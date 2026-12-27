@@ -1,17 +1,19 @@
 {
-  "code": 19,
-  "name": "0.19",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.19.apk",
+  "code": 20,
+  "name": "0.20",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.20.apk",
   "news": {
     "en": [
-      "15 places for your quests to lead through, and maps that keep changing the more you play",
-      "Pets have habits of their own. Tap yours and see what it does",
-      "Tap someone in your group to see their profile and pet. In My profile you choose what others see of yours"
+      "Before you join or make a group, you see what others will see and can hide it",
+      "In a challenge without the phone, chat bubbles and other windows on top now count as leaving. Calls still don't",
+      "The boss card no longer covers your character on the map",
+      "You can delete beaten quests and keep your XP, coins and badges"
     ],
     "lt": [
-      "15 vietų, per kurias veda tavo žygiai, ir žemėlapiai, kurie keičiasi tau žaidžiant",
-      "Augintiniai turi savų įpročių. Paliesk savąjį ir pamatysi, ką jis daro",
-      "Paliesk žmogų grupėje ir pamatysi jo profilį bei augintinį. Skiltyje „Mano profilis“ pasirinksi, ką apie tave mato kiti"
+      "Prieš prisijungiant prie grupės ar ją kuriant matysi, ką apie tave matys kiti, ir galėsi tai paslėpti",
+      "Iššūkyje be telefono pokalbių burbulai ir kiti langai virš žaidimo dabar laikomi išėjimu. Skambučiai vis dar nesiskaito",
+      "Boso kortelė nebeuždengia veikėjo žemėlapyje",
+      "Įveiktus žygius galima ištrinti, o XP, monetos ir ženkleliai lieka"
     ]
   }
 }
