@@ -1,17 +1,17 @@
 {
-  "code": 5,
-  "name": "0.5",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.5.apk",
+  "code": 6,
+  "name": "0.6",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.6.apk",
   "news": {
     "en": [
-      "Take a photo right in the app, or pick one from the gallery",
-      "Settings now have their own screen, behind the gear",
-      "Pick your title from tiles with icons, on a tidier character screen"
+      "Groups: make one, send the code and see who earns the most XP this week",
+      "Works together with the iPhone version",
+      "Mark a quest private to keep its XP off the board"
     ],
     "lt": [
-      "Fotografuok tiesiai programėlėje arba pasirink nuotrauką iš galerijos",
-      "Nustatymai dabar atskirame ekrane, po krumpliaračiu",
-      "Titulą rinkis iš kortelių su ženkliukais, o veikėjo ekranas tvarkingesnis"
+      "Grupės: sukurk savo, nusiųsk kodą ir žiūrėk, kas per savaitę surinks daugiausia XP",
+      "Kartu gali žaisti ir „iPhone“ naudotojai",
+      "Pažymėk žygį privačiu ir jo XP lentelėje nebus skaičiuojami"
     ]
   }
 }
