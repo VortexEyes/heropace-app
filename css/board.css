@@ -1,0 +1,16 @@
+
+.groups{max-width:760px;margin:auto;padding-inline:16px}.groups .pad{padding-inline:0}.groups .when{color:var(--soft);margin:4px 0 12px}.groups .top .go{flex:none}
+.grh{margin:24px 0 10px}.big2{font:800 25px/1 var(--head);min-height:56px;padding:10px 24px;border-radius:14px}
+.podium{display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:end;gap:6px;background:var(--sea);color:#fff;margin:16px -16px 0;padding:18px 12px 0}
+.podium>*{display:grid;justify-items:center;text-align:center;min-width:0}.podium>*{grid-row:1}.podium .p1{grid-column:2}.podium .p2{grid-column:1}.podium .p3{grid-column:3}
+.podium .hero-art{width:min(100%,92px);height:auto;margin-bottom:-6px}.podium .p1 .hero-art{width:min(100%,118px)}
+.podium i{width:100%;display:grid;place-items:center;font:800 34px/1 var(--head);color:#3b2a00;background:var(--gold);border-radius:10px 10px 0 0;height:72px;grid-row:2}
+.podium .p2 i{background:#d3dde3;height:52px}.podium .p3 i{background:#e0a878;height:38px}
+.podium li>div{display:grid;width:100%;padding:8px 2px 14px;align-content:start;min-height:112px}.podium strong{line-height:1.15;overflow-wrap:anywhere}.podium small{color:inherit}.podium b{font:800 25px/1.1 var(--head)}
+.podium em,.ranks em{font-style:normal;font-size:13.5px;font-weight:700;background:var(--gold);color:#3b2a00;border-radius:6px;padding:0 6px;display:inline-block}
+.podium.quiet{padding-top:28px}
+.ranks{margin-top:8px}.ranks li{display:grid;grid-template-columns:30px 52px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:2px solid var(--line)}
+.ranks i{font:800 24px/1 var(--head);text-align:center;color:var(--soft)}.ranks li>div{display:grid;min-width:0}.ranks strong{line-height:1.2;overflow-wrap:anywhere}.ranks b{font:800 24px/1 var(--head);color:var(--route);white-space:nowrap}
+.groups>.danger{margin:14px 0 0 -14px}input.code{text-transform:uppercase;letter-spacing:.06em}p.code{font:800 58px/1 var(--head);letter-spacing:.03em;text-align:center;background:var(--sea);color:#fff;border-radius:16px;padding:24px 8px;margin:18px 0;user-select:all}
+dialog.grOut{height:fit-content;margin:auto;width:min(calc(100% - 32px),480px);border-radius:20px}dialog.grOut h1{font-size:28px}
+@media(max-width:380px){nav button{font-size:13px}}
