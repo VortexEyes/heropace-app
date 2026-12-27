@@ -201,6 +201,40 @@ dialog.update .points{margin-bottom:18px}dialog.update .hp{margin:18px auto 6px}
 @media(max-height:520px){.stage.pin,.making .poster{position:relative;top:0}}
 .shots{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;position:relative}.photo .shots label.plain{margin:0}
 .looks .chips{margin-bottom:10px}.looks .chips button{flex:1}
+.live{overflow:hidden;background:var(--sky)}.live canvas{display:block;width:100%;height:100%}
+.v-sunset{--sky:linear-gradient(#4a5488,#ee9a78 40%,#f9ae5c 50%,#94708e 62%,#a88670 82%)}.v-mist{--sky:linear-gradient(#cfc7a4,#8b9688 60%,#3c4f2a 84%)}.v-rain{--sky:linear-gradient(#17203a,#523a40 80%,#5f3417 82%)}.v-aurora{--sky:linear-gradient(#143a48,#2f9c74 45%,#17323a 62%,#2c5560 84%)}
+.pic .live{position:absolute;inset:0}.shop button.pic{margin:0;padding:0;height:138px;min-height:0}.pic>span{position:absolute;right:6px;bottom:6px;background:var(--bg);color:var(--ink);border-radius:9px;padding:3px 9px;font-size:14.5px;font-weight:700}.shop button.pic[aria-pressed=true]{box-shadow:0 0 0 3px var(--route)}
+.livehead{font:800 26px/1.1 var(--head);margin:28px 0 4px}.livehead+p{margin-bottom:14px}
+.peeking{position:absolute;left:12px;bottom:12px;margin:0;max-width:40%;background:var(--bg);border-radius:10px;padding:5px 11px;font-size:15px;font-weight:700;line-height:1.2}
+.halo{fill:light-dark(#fff3b8,#e9eef5);opacity:.2}.air{display:none}
+@media(prefers-reduced-motion:no-preference){
+:is(.me,.poster-hero) :is(.torso,.head,.mane,.arm-l,.arm-r,.gaze){transform-box:view-box}
+.torso{transform-origin:60px 138px}:is(.me,.poster-hero) .head{transform-origin:60px 84px}.mane{transform-origin:60px 30px}.arm-l{transform-origin:41px 99px}.arm-r{transform-origin:79px 99px}
+:is(.me,.poster-hero)>.hero-art{animation:none;overflow:visible}
+:is(.me,.poster-hero) .torso{animation:shift 5.6s ease-in-out infinite}@keyframes shift{0%,100%{transform:rotate(-.9deg)}25%{transform:translateY(1.3px)}50%{transform:rotate(.9deg)}75%{transform:translateY(1.3px)}}
+:is(.me,.poster-hero) .head{animation:tilt-head 8.4s ease-in-out infinite}@keyframes tilt-head{0%,100%{transform:none}22%{transform:translateY(1px) rotate(2.2deg)}48%{transform:rotate(-.6deg)}70%{transform:translateY(1px) rotate(-2.4deg)}}
+:is(.me,.poster-hero) .mane{animation:mane 3.4s ease-in-out infinite alternate}@keyframes mane{from{transform:rotate(-1.3deg)}to{transform:rotate(1.5deg)}}
+:is(.me,.poster-hero) .gaze{animation:gaze 9.7s ease-in-out infinite}@keyframes gaze{0%,38%,78%,100%{transform:none}42%,54%{transform:translate(-1.7px,.3px)}60%,72%{transform:translate(1.8px,-.3px)}}
+.me .arm-l{animation:arm-l 4.2s ease-in-out infinite alternate}@keyframes arm-l{from{transform:rotate(-2deg)}to{transform:rotate(6deg)}}
+.me .arm-r{animation:arm-r 16.8s ease-in-out infinite}@keyframes arm-r{0%,25%,50%,75%,100%{transform:rotate(2deg)}12.5%,37.5%,62.5%{transform:rotate(-6deg)}80%,86%,92%{transform:rotate(-124deg)}83%,89%{transform:rotate(-100deg)}}
+.me.wave .arm-r{animation:wave 1.7s ease-in-out}@keyframes wave{0%,100%{transform:none}18%,42%,66%{transform:rotate(-126deg)}30%,54%,78%{transform:rotate(-98deg)}}
+.me.hop .hero-art{animation:hop .7s cubic-bezier(.3,1.6,.5,1)}.me.hop .arm-l{animation:shake .22s linear infinite alternate}.me.hop .arm-r{animation:shake .22s linear infinite alternate-reverse}@keyframes shake{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.me.dance .hero-art{animation:dance-hero 1.5s ease-in-out}@keyframes dance-hero{0%,100%{transform:none}8%,33%,58%,83%{transform:scale(1.05,.94)}20%,70%{transform:translate(-7px,-9px) rotate(-6deg) scale(.98,1.03)}45%,92%{transform:translate(7px,-9px) rotate(6deg) scale(.98,1.03)}}
+.me.dance .arm-l{animation:dance-l 1.5s ease-in-out}@keyframes dance-l{0%,100%{transform:none}20%,70%{transform:rotate(62deg)}45%,92%{transform:rotate(14deg)}}.me.dance .arm-r{animation:dance-r 1.5s ease-in-out}@keyframes dance-r{0%,100%{transform:none}20%,70%{transform:rotate(-14deg)}45%,92%{transform:rotate(-62deg)}}
+:is(.stage,.poster) .sway{transform-box:view-box;transform-origin:0 0;animation:sway 4.6s var(--w,0s) ease-in-out infinite alternate}@keyframes sway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.4deg)}}
+.stage .reed{transform-box:fill-box;transform-origin:50% 100%;animation:sway 2.3s var(--w,0s) ease-in-out infinite alternate}
+.stage .boat{transform-box:fill-box;transform-origin:50% 100%;animation:sail 44s ease-in-out infinite alternate}@keyframes sail{0%{transform:rotate(-3deg)}10%{transform:translate(7px,1px) rotate(3deg)}20%{transform:translate(18px) rotate(-3deg)}30%{transform:translate(31px,1px) rotate(3deg)}40%{transform:translate(46px) rotate(-3deg)}50%{transform:translate(62px,1px) rotate(3deg)}60%{transform:translate(78px) rotate(-3deg)}70%{transform:translate(93px,1px) rotate(3deg)}80%{transform:translate(106px) rotate(-3deg)}90%{transform:translate(116px,1px) rotate(3deg)}100%{transform:translate(122px) rotate(-3deg)}}
+.stage .glint{animation:glint 2.7s ease-in-out infinite alternate}@keyframes glint{from{opacity:.15}to{opacity:.75;transform:translateX(7px)}}
+:is(.stage,.poster) .cloud g{animation:cloud-a 130s -29s linear infinite}:is(.stage,.poster) .cloud g+g{animation:cloud-b 100s -73s linear infinite}@keyframes cloud-a{from{transform:translateX(-110px)}to{transform:translateX(380px)}}@keyframes cloud-b{from{transform:translateX(-360px)}to{transform:translateX(125px)}}
+:is(.stage,.poster) .halo{transform-box:fill-box;transform-origin:50% 50%;animation:halo 5s ease-in-out infinite alternate}@keyframes halo{to{transform:scale(1.28);opacity:.1}}
+.stage .lamp{animation:lamp 11s var(--w,0s) ease-in-out infinite}@keyframes lamp{0%,58%,82%,100%{opacity:1}64%,76%{opacity:.22}}
+.air{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none}.air i{position:absolute;left:var(--x);top:var(--y);width:calc(6px*var(--z));height:calc(6px*var(--z));border-radius:50%;background:#fff;will-change:transform}
+.air-snow i{top:-12px;animation:snowfall calc(12s/var(--z)) var(--w) linear infinite}@keyframes snowfall{25%{transform:translate(12px,115px)}50%{transform:translate(-6px,230px)}75%{transform:translate(14px,345px)}100%{transform:translate(0,460px)}}
+.air-meadow i{opacity:0;background:#fffbe0;animation:seed 15s var(--w) ease-in-out infinite}@keyframes seed{0%{opacity:0;transform:none}15%{opacity:.9}50%{transform:translate(46px,-34px)}85%{opacity:.8}100%{opacity:0;transform:translate(120px,-12px)}}
+.air-pines i{top:calc(32% + var(--y)*.55);opacity:0;background:#ffe98a;box-shadow:0 0 9px 3px #ffe98a99;animation:glowfly 7s var(--w) ease-in-out infinite}@keyframes glowfly{0%,100%{opacity:0;transform:none}25%{opacity:.95;transform:translate(14px,-16px)}50%{opacity:.15;transform:translate(30px,-4px)}75%{opacity:.9;transform:translate(16px,12px)}}
+.air-city i{top:88%;opacity:0;background:#ffd27a;box-shadow:0 0 10px 3px #ff9a3c99;animation:ember 14s var(--w) linear infinite}@keyframes ember{12%{opacity:.95}70%{opacity:.7}100%{opacity:0;transform:translate(26px,-330px)}}
+.air-dunes i{top:calc(62% + var(--y)*.35);height:2px;width:26px;opacity:0;background:#fff3cf;animation:sand 6s var(--w) linear infinite}@keyframes sand{0%{transform:translateX(-60px)}35%{opacity:.6}100%{opacity:0;transform:translateX(170px)}}
+}
 body{padding:env(safe-area-inset-top,0) env(safe-area-inset-right,0) 0 env(safe-area-inset-left,0)}
 dialog{padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
 #install{position:fixed;inset:0;z-index:8;overflow-y:auto;background:var(--bg);padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
