@@ -1,17 +1,17 @@
 {
-  "code": 13,
-  "name": "0.13",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.13.apk",
+  "code": 14,
+  "name": "0.14",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.14.apk",
   "news": {
     "en": [
-      "Your character moves more: tap it and see",
-      "Backgrounds now move too",
-      "Four realistic moving backgrounds to buy with coins, and you can try them first"
+      "Savings quests follow your own days of the month, with nothing to miss in between",
+      "Save a specific amount and see the finish day, or just put money aside",
+      "Savings quests you already started stay as they are, and can switch"
     ],
     "lt": [
-      "Veikėjas juda gyviau: bakstelėk jį ir pamatysi",
-      "Dabar juda ir fonai",
-      "Keturi tikroviški judantys fonai už monetas, o prieš perkant juos galima išbandyti"
+      "Taupymo žygiai derinasi prie tavo pasirinktų mėnesio dienų, o tarp jų nieko nepraleisi",
+      "Taupyk konkrečią sumą ir matyk, kada baigsi, arba tiesiog atsidėk pinigų",
+      "Jau pradėti taupymo žygiai lieka kaip buvę, bet gali juos pakeisti"
     ]
   }
 }
