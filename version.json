@@ -1,21 +1,17 @@
 {
-  "code": 16,
-  "name": "0.16",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.16.apk",
+  "code": 17,
+  "name": "0.17",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.17.apk",
   "news": {
     "en": [
-      "12 new animals, from a kitten to a phoenix",
-      "Challenge each other in your group with small tasks",
-      "A new time picker for reminders",
-      "Take a break of any length and find more ideas for your fun list",
-      "See on the Journey screen how many hidden surprises you have found"
+      "Try on any outfit, hat, animal or background before you buy it",
+      "New photos take less space, and Settings shows how much, with a way to delete old ones",
+      "Got a gift code? Enter it in Settings"
     ],
     "lt": [
-      "12 naujų gyvūnų: nuo kačiuko iki fenikso",
-      "Meskite vieni kitiems iššūkius grupėje: tai mažos užduotys",
-      "Naujas laiko pasirinkimas priminimams",
-      "Pertrauka gali būti bet kokio ilgio, o malonių dalykų sąraše daugiau idėjų",
-      "Skiltyje „Kelionė“ matysi, kiek paslėptų staigmenų jau pavyko rasti"
+      "Prieš perkant galima pasimatuoti bet kokią aprangą, kepurę, gyvūną ar foną",
+      "Naujos nuotraukos užima mažiau vietos, o nustatymuose matysi kiek ir galėsi ištrinti senas",
+      "Turi dovanos kodą? Įvesk jį nustatymuose"
     ]
   }
 }
