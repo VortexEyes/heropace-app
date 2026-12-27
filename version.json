@@ -1,17 +1,17 @@
 {
-  "code": 12,
-  "name": "0.12",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.12.apk",
+  "code": 13,
+  "name": "0.13",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.13.apk",
   "news": {
     "en": [
-      "From now on Heropace updates itself: tap Update, with no file to look for",
-      "No update files are left on your phone",
-      "The first time, Android asks you to allow it"
+      "Your character moves more: tap it and see",
+      "Backgrounds now move too",
+      "Four realistic moving backgrounds to buy with coins, and you can try them first"
     ],
     "lt": [
-      "Nuo šiol Heropace atsinaujina pati: bakstelėk „Atnaujinti“ ir failo ieškoti nebereikės",
-      "Telefone nebelieka atnaujinimo failų",
-      "Pirmą kartą „Android“ paprašys tai leisti"
+      "Veikėjas juda gyviau: bakstelėk jį ir pamatysi",
+      "Dabar juda ir fonai",
+      "Keturi tikroviški judantys fonai už monetas, o prieš perkant juos galima išbandyti"
     ]
   }
 }
