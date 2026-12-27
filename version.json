@@ -1,17 +1,17 @@
 {
-  "code": 4,
-  "name": "0.4",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.4.apk",
+  "code": 5,
+  "name": "0.5",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.5.apk",
   "news": {
     "en": [
-      "New character creator: body, face, hair, glasses and more, all free",
-      "Try \"Surprise me\" for a random character",
-      "Bosses of your own goals now look like the goal"
+      "Take a photo right in the app, or pick one from the gallery",
+      "Settings now have their own screen, behind the gear",
+      "Pick your title from tiles with icons, on a tidier character screen"
     ],
     "lt": [
-      "Naujas veikėjo kūrimas: kūnas, veidas, plaukai, akiniai ir kita, viskas nemokamai",
-      "Bakstelėk „Nustebink mane“ ir gauk atsitiktinį veikėją",
-      "Savo sukurtuose žygiuose dabar sutiksi bosą, kuris atrodo pagal tikslą"
+      "Fotografuok tiesiai programėlėje arba pasirink nuotrauką iš galerijos",
+      "Nustatymai dabar atskirame ekrane, po krumpliaračiu",
+      "Titulą rinkis iš kortelių su ženkliukais, o veikėjo ekranas tvarkingesnis"
     ]
   }
 }
