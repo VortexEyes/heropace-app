@@ -1,17 +1,19 @@
 {
-  "code": 14,
-  "name": "0.14",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.14.apk",
+  "code": 15,
+  "name": "0.15",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.15.apk",
   "news": {
     "en": [
-      "Savings quests follow your own days of the month, with nothing to miss in between",
-      "Save a specific amount and see the finish day, or just put money aside",
-      "Savings quests you already started stay as they are, and can switch"
+      "Earned rest: make a list of fun things and take a break after a small quest",
+      "Friendly reminders at a time you choose, at most one a day",
+      "Cheer when someone in your group beats a boss",
+      "Tell us in Settings: write if something is broken or missing"
     ],
     "lt": [
-      "Taupymo žygiai derinasi prie tavo pasirinktų mėnesio dienų, o tarp jų nieko nepraleisi",
-      "Taupyk konkrečią sumą ir matyk, kada baigsi, arba tiesiog atsidėk pinigų",
-      "Jau pradėti taupymo žygiai lieka kaip buvę, bet gali juos pakeisti"
+      "Užsitarnautas poilsis: susidaryk malonių dalykų sąrašą ir pailsėk po užduoties",
+      "Draugiški priminimai tavo pasirinktu laiku, ne dažniau kaip kartą per dieną",
+      "Pasveikink, kai kas nors iš tavo grupės įveikia bosą",
+      "„Parašyk mums“ nustatymuose: pranešk, jei kas nors neveikia ar ko nors trūksta"
     ]
   }
 }
