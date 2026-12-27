@@ -236,6 +236,11 @@ dialog.update .points{margin-bottom:18px}dialog.update .hp{margin:18px auto 6px}
 .air-dunes i{top:calc(62% + var(--y)*.35);height:2px;width:26px;opacity:0;background:#fff3cf;animation:sand 6s var(--w) linear infinite}@keyframes sand{0%{transform:translateX(-60px)}35%{opacity:.6}100%{opacity:0;transform:translateX(170px)}}
 }
 .pays small{display:block}.ahead{margin:4px 0 8px}.ahead div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}.ahead div:last-child{border:0}.ahead dd{margin:0;font-weight:700}
+.rest-card{margin:20px 0 0}.rest-pick{background:var(--sea);color:#fff;border-radius:18px;margin-top:18px;padding:14px 16px 18px;display:grid;justify-items:center;text-align:center;gap:4px}.rest-pick .hero-art{height:150px;width:auto}.rest-pick strong{font:800 34px/1.05 var(--head);overflow-wrap:anywhere}
+.rest-none{margin-top:18px;font-weight:600}.rest-list li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:2px solid var(--line)}.rest-list span{display:grid;overflow-wrap:anywhere}.restList .chips small{font-weight:400}
+.win .note{text-align:left}
+.restList .chips button{text-align:left;flex-direction:column;align-items:flex-start;gap:0}
+.restEnd .goal{margin:12px 0}.restEnd .chips{justify-content:center}
 body{padding:env(safe-area-inset-top,0) env(safe-area-inset-right,0) 0 env(safe-area-inset-left,0)}
 dialog{padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
 #install{position:fixed;inset:0;z-index:8;overflow-y:auto;background:var(--bg);padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
