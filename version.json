@@ -1,17 +1,17 @@
 {
-  "code": 21,
-  "name": "0.21",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.21.apk",
+  "code": 22,
+  "name": "0.22",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.22.apk",
   "news": {
     "en": [
-      "Many more badges to earn, sorted into groups on the Journey screen",
-      "What you have already done counts: you get those badges and their coins right away",
-      "Every badge unlocks a title for your character"
+      "In a challenge without the phone, the notification to come back counts down the seconds",
+      "If the time to come back runs out, you get a notification about that too",
+      "A short call no longer uses up your time to come back"
     ],
     "lt": [
-      "Daug naujų ženklelių, suskirstytų į grupes kelionės ekrane",
-      "Tai, ką jau nuveikei, skaičiuojasi: tuos ženklelius ir jų monetas gausi iškart",
-      "Kiekvienas ženklelis atrakina titulą tavo veikėjui"
+      "Iššūkyje be telefono pranešimas grįžti rodo, kiek sekundžių liko",
+      "Jei laikas grįžti baigiasi, apie tai irgi gausi pranešimą",
+      "Trumpas skambutis nebesumažina laiko grįžti"
     ]
   }
 }
