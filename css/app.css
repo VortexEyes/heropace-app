@@ -261,6 +261,7 @@ dialog.update .points{margin-bottom:18px}dialog.update .hp{margin:18px auto 6px}
 .win .note{text-align:left}
 .restEnd .goal{margin:12px 0}.restEnd .chips{justify-content:center}
 .stage header>div:first-child{min-width:0}.mytag{display:flex;align-items:center;gap:7px;width:fit-content;max-width:100%;background:#fff3cf;color:#3b2a00;box-shadow:inset 0 0 0 2px #d99a00;border-radius:12px;padding:5px 12px 5px 8px;font-weight:700;font-size:15.5px;line-height:1.2}.mytag .ico,.gifts .ico{width:22px;height:22px;flex:none}.stage .mytag{margin-top:6px}.gifted .mytag{margin:12px 0;font-size:19px}.gifted .cheer .pet-art{position:relative;width:110px}
+.giftpets{display:flex;justify-content:center;gap:6px;margin:0 0 14px}.giftpets figure{margin:0;flex:1;min-width:0;max-width:150px;text-align:center;font-weight:700;font-size:14.5px;line-height:1.2}.giftpets .pet-art{width:100%;height:auto}.giftpets figcaption{margin-top:4px}
 #f-gift{text-transform:uppercase;letter-spacing:.06em}#f-gift::placeholder{opacity:.5}
 .pic-ages{display:grid;gap:10px;margin-top:10px}.pic-ages button{display:grid;justify-content:start;justify-items:start;text-align:left;gap:2px;padding:12px 16px}.pic-ages button:disabled{opacity:.55}#room>button{margin-top:12px}.proof .logpic{margin-top:10px}.picSure p{margin-top:10px}.picSure .wide{margin-top:14px}
 .badges{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:18px 10px}.badges .medal{width:70px}.badges strong{font-size:15.5px;overflow-wrap:anywhere}.badges small{font-size:14px}
