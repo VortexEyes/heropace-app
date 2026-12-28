@@ -30,3 +30,4 @@ dialog.grOut{height:fit-content;margin:auto;width:min(calc(100% - 32px),480px);b
 :is(.profile,.before) .tiles .pic{height:72px}:is(.profile,.before) .tiles .pic svg:not(.ico){height:66px}:is(.profile,.before) .tiles .pic .scene{position:absolute;inset:0;width:100%;height:100%}:is(.profile,.before) .tiles .pic .ico{width:36px;height:36px}
 .ranks~[data-a=cardMine]{margin-top:12px}
 .before .sure-bar{position:sticky;bottom:0;background:var(--bg);margin:20px -16px 0;padding:10px 16px 14px;z-index:1}.before .sure-bar .wide{margin-top:0}.before .sure-bar .err{margin-bottom:8px}
+.says-list .said{background:var(--tint);border-radius:12px;padding:6px 12px;margin:4px 0 0;justify-self:start}.says-list+button,.says-list+button+button{margin-top:14px}.sayNew .chips{margin-top:16px}.sayNew .chips button{text-align:left}

@@ -1,9 +1,9 @@
 
-#lab-bar{box-sizing:border-box;height:44px;position:sticky;top:env(safe-area-inset-top,0);z-index:6;width:100%;border-radius:0;justify-content:flex-start;padding:6px 16px;background:#3b2a00;color:#ffc629;font-size:16px;text-align:left}
+#lab-bar{box-sizing:border-box;height:44px;position:fixed;top:env(safe-area-inset-top,0);left:0;z-index:6;width:100%;border-radius:0;justify-content:flex-start;padding:6px 16px;background:#3b2a00;color:#ffc629;font-size:16px;text-align:left}
 #lab-bar .ico{width:22px;height:22px;flex:none}#lab-bar span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#lab-bar b{text-decoration:underline;text-underline-offset:3px}
 .lab .chips{margin-top:10px}.lab .chips+p{margin-top:12px}.lab section>p>.plain{margin-top:12px}
 .lab-say{position:sticky;bottom:12px;margin:14px 0 0;padding:10px 16px;border-radius:12px;background:#3b2a00;color:#ffc629;font-weight:700;text-align:center;pointer-events:none}.lab-say:empty{display:none}
-#lab-bar~#app{--lab:calc(44px + env(safe-area-inset-top,0px))}
+#lab-bar~#app{padding-top:44px;--lab:calc(44px + env(safe-area-inset-top,0px))}
 @media(min-width:820px){#lab-bar~#app nav{top:var(--lab)}}
 @media(min-height:521px){#lab-bar~#app .stage.pin{top:calc(var(--see) - var(--h) + var(--lab))}#lab-bar~#app .making .poster{top:var(--lab)}}
 @media(min-height:521px) and (min-width:820px){#lab-bar~#app .stage.pin{top:calc(var(--see) - var(--h) + 64px + var(--lab))}}
