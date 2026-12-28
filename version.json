@@ -1,19 +1,19 @@
 {
-  "code": 23,
-  "name": "0.23",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.23.apk",
+  "code": 24,
+  "name": "0.24",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.24.apk",
   "news": {
     "en": [
-      "Send your group a ready-made message, such as \"Who is playing today?\"",
-      "While the game is open, news from friends shows up by itself",
-      "Challenges that are over can be cleared from the list",
-      "In a challenge without the phone, the seconds to come back are much bigger"
+      "The Groups screen is tidier, and whoever made a group can choose admins and how long messages stay",
+      "If you write to us, the answer now shows up in the game",
+      "When a challenge without the phone fails, you see why",
+      "No more white lines flashing across the beach background"
     ],
     "lt": [
-      "Nusiųsk grupei paruoštą žinutę, pavyzdžiui, „Kas šiandien žaidžia?“",
-      "Kol žaidimas atvertas, draugų naujienos atsiranda pačios",
-      "Pasibaigusius iššūkius galima pašalinti iš sąrašo",
-      "Iššūkyje be telefono sekundės, likusios grįžti, dabar daug didesnės"
+      "Grupių ekranas tvarkingesnis, o grupės kūrėjas gali paskirti administratorius ir pasirinkti, kiek laiko lieka žinutės",
+      "Jei mums parašysi, atsakymą matysi žaidime",
+      "Jei iššūkis be telefono nepavyksta, matysi kodėl",
+      "Paplūdimio fone nebemirga baltos linijos"
     ]
   }
 }
