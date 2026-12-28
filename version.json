@@ -1,19 +1,17 @@
 {
-  "code": 24,
-  "name": "0.24",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.24.apk",
+  "code": 25,
+  "name": "0.25",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.25.apk",
   "news": {
     "en": [
-      "The Groups screen is tidier, and whoever made a group can choose admins and how long messages stay",
-      "If you write to us, the answer now shows up in the game",
-      "When a challenge without the phone fails, you see why",
-      "No more white lines flashing across the beach background"
+      "A new gift for one of our testers, with three furry animals",
+      "A gift can now hold several animals, and you switch between them in the wardrobe",
+      "Got a gift code? Enter it in Settings"
     ],
     "lt": [
-      "Grupių ekranas tvarkingesnis, o grupės kūrėjas gali paskirti administratorius ir pasirinkti, kiek laiko lieka žinutės",
-      "Jei mums parašysi, atsakymą matysi žaidime",
-      "Jei iššūkis be telefono nepavyksta, matysi kodėl",
-      "Paplūdimio fone nebemirga baltos linijos"
+      "Nauja dovana vienam iš mūsų testuotojų, su trimis pūkuotais gyvūnais",
+      "Dovanoje dabar gali būti keli gyvūnai, o juos keisti galima spintoje",
+      "Turi dovanos kodą? Įvesk jį nustatymuose"
     ]
   }
 }
