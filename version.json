@@ -1,17 +1,17 @@
 {
-  "code": 26,
-  "name": "0.26",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.26.apk",
+  "code": 27,
+  "name": "0.27",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.27.apk",
   "news": {
     "en": [
-      "Up to three pets can come along at once, choose them in the wardrobe",
-      "Six new animals in the shop: penguin, seal, raccoon, otter, koala and highland calf",
-      "The ordinary animals and the ones from gifts now have real-looking fur, and yours stay yours"
+      "Six new backgrounds with cars, each with a car of its own",
+      "Street after rain, neon street, mountain road, autumn yard, desert road and garage",
+      "Find them in the wardrobe under Scenes, and try them before you buy"
     ],
     "lt": [
-      "Kartu gali eiti iki trijų gyvūnų, pasirink juos spintoje",
-      "Šeši nauji gyvūnai parduotuvėje: pingviniukas, ruoniukas, meškėnas, ūdriukas, koala ir gauruotas veršiukas",
-      "Paprasti ir dovanų gyvūnai dabar atrodo kaip tikri, o turimi lieka tavo"
+      "Šeši nauji fonai su automobiliais, kiekviename vis kitas automobilis",
+      "Gatvė po lietaus, neoninė gatvė, kalnų kelias, rudeninis kiemas, dykumos kelias ir garažas",
+      "Rasi juos spintoje, skiltyje „Fonai“, ir gali išbandyti prieš pirkdamas"
     ]
   }
 }
