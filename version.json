@@ -1,19 +1,17 @@
 {
-  "code": 20,
-  "name": "0.20",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.20.apk",
+  "code": 21,
+  "name": "0.21",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.21.apk",
   "news": {
     "en": [
-      "Before you join or make a group, you see what others will see and can hide it",
-      "In a challenge without the phone, chat bubbles and other windows on top now count as leaving. Calls still don't",
-      "The boss card no longer covers your character on the map",
-      "You can delete beaten quests and keep your XP, coins and badges"
+      "Many more badges to earn, sorted into groups on the Journey screen",
+      "What you have already done counts: you get those badges and their coins right away",
+      "Every badge unlocks a title for your character"
     ],
     "lt": [
-      "Prieš prisijungiant prie grupės ar ją kuriant matysi, ką apie tave matys kiti, ir galėsi tai paslėpti",
-      "Iššūkyje be telefono pokalbių burbulai ir kiti langai virš žaidimo dabar laikomi išėjimu. Skambučiai vis dar nesiskaito",
-      "Boso kortelė nebeuždengia veikėjo žemėlapyje",
-      "Įveiktus žygius galima ištrinti, o XP, monetos ir ženkleliai lieka"
+      "Daug naujų ženklelių, suskirstytų į grupes kelionės ekrane",
+      "Tai, ką jau nuveikei, skaičiuojasi: tuos ženklelius ir jų monetas gausi iškart",
+      "Kiekvienas ženklelis atrakina titulą tavo veikėjui"
     ]
   }
 }
