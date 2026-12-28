@@ -1,0 +1,21 @@
+
+.car{overflow:hidden;background:var(--sky)}.car img,.car svg{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}.pic .car{position:absolute;inset:0}.pic .car svg{height:100%}
+.s-carstreet{--sky:linear-gradient(#2a1a14,#7a4a26 45%,#241c1a)}.s-carneon{--sky:linear-gradient(#0d0c1a,#40304f 45%,#191a33)}.s-carpass{--sky:linear-gradient(#b08c98,#e0b7a4 35%,#6d4a55 55%,#574c50)}.s-caryard{--sky:linear-gradient(#8f8c9c,#6f635f 45%,#3a3a3f)}.s-cardesert{--sky:linear-gradient(#c49a93,#d38a63 35%,#8a4128 50%,#594b48)}.s-cargarage{--sky:linear-gradient(#6b6f76,#35383d 45%,#17181b)}
+.car .on{opacity:.35}.car .bulb{opacity:.3}.car .lampy{opacity:.4}.car .sunny{opacity:.35}.car .mist{opacity:.4}.car :is(.ring,.off,.bird){opacity:0}
+.car .ring{fill:none;stroke:#fff;stroke-width:2.5}.car .off{fill:#0a0a14}.car .lights .off{fill:#26282c}.car .bird{fill:none;stroke:#3a2430;stroke-width:3;stroke-linecap:round}.car .tube{stroke:#fff;stroke-width:5;stroke-linecap:round;opacity:.15}
+@media(prefers-reduced-motion:no-preference){
+.stage .car .on{animation:car-on 3.4s ease-in-out infinite alternate}@keyframes car-on{from{opacity:.25}to{opacity:.5}}
+.stage .beam .on{animation:car-beam 16s linear infinite}@keyframes car-beam{0%,60%,62.500%,65%,100%{opacity:.35}61%,64%{opacity:1}}
+.stage .car .bulb{animation:car-bulb 5s var(--w,0s) ease-in-out infinite alternate}@keyframes car-bulb{0%,45%{opacity:.12}100%{opacity:.75}}
+.stage .car .lampy{animation:car-lampy 13s linear infinite}@keyframes car-lampy{0%,70%,73%,76%,100%{opacity:.45}71%,74%{opacity:.08}}
+.stage .car .sunny{animation:car-sunny 8s ease-in-out infinite alternate}@keyframes car-sunny{from{opacity:.15}to{opacity:.6}}
+.stage .car .ring{transform-box:fill-box;transform-origin:50% 50%;animation:car-ring 5.2s var(--w,0s) ease-out infinite}@keyframes car-ring{0%{opacity:0;transform:scale(.05)}6%{opacity:.5}38%,100%{opacity:0;transform:scale(1)}}
+.stage .car .off{animation:car-off 15s var(--w,0s) step-end infinite}@keyframes car-off{0%,62%,66%,71%{opacity:0}60%,64%,68%{opacity:.78}}
+.stage .car .tube{animation:car-tube 4s ease-in-out infinite alternate}.stage .car .tube.blue{animation-delay:-2.6s}@keyframes car-tube{from{opacity:0}to{opacity:.6}}
+.stage .car .mist{animation:car-mist 38s var(--w,0s) ease-in-out infinite alternate}@keyframes car-mist{from{transform:translateX(-170px);opacity:.25}to{transform:translateX(170px);opacity:.75}}
+.stage .car .flock{animation:car-flock 46s -12s linear infinite}@keyframes car-flock{from{transform:translate(620px,70px)}to{transform:translate(-1100px,-40px)}}
+.stage .car .bird{opacity:.75;transform-box:fill-box;transform-origin:50% 100%;animation:car-flap .62s var(--w,0s) ease-in-out infinite alternate}@keyframes car-flap{from{transform:scaleY(1)}to{transform:scaleY(-.45)}}
+.air-caryard i{top:-14px;width:calc(9px*var(--z));height:calc(8px*var(--z));border-radius:0 75% 0 75%;background:#c9761f;animation:car-leaf calc(13s/var(--z)) var(--w) linear infinite}.air-caryard i:nth-child(3n){background:#a83f1c}.air-caryard i:nth-child(3n+1){background:#d9a02c}
+@keyframes car-leaf{25%{transform:translate(30px,115px) rotate(130deg)}50%{transform:translate(4px,230px) rotate(210deg)}75%{transform:translate(40px,345px) rotate(330deg)}100%{transform:translate(16px,460px) rotate(420deg)}}
+.air-cardesert i{top:calc(50% + var(--y)*.45);height:2px;width:22px;opacity:0;background:#ffd9b0;animation:sand 7s var(--w) linear infinite}
+}
