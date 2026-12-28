@@ -1,17 +1,19 @@
 {
-  "code": 22,
-  "name": "0.22",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.22.apk",
+  "code": 23,
+  "name": "0.23",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.23.apk",
   "news": {
     "en": [
-      "In a challenge without the phone, the notification to come back counts down the seconds",
-      "If the time to come back runs out, you get a notification about that too",
-      "A short call no longer uses up your time to come back"
+      "Send your group a ready-made message, such as \"Who is playing today?\"",
+      "While the game is open, news from friends shows up by itself",
+      "Challenges that are over can be cleared from the list",
+      "In a challenge without the phone, the seconds to come back are much bigger"
     ],
     "lt": [
-      "Iššūkyje be telefono pranešimas grįžti rodo, kiek sekundžių liko",
-      "Jei laikas grįžti baigiasi, apie tai irgi gausi pranešimą",
-      "Trumpas skambutis nebesumažina laiko grįžti"
+      "Nusiųsk grupei paruoštą žinutę, pavyzdžiui, „Kas šiandien žaidžia?“",
+      "Kol žaidimas atvertas, draugų naujienos atsiranda pačios",
+      "Pasibaigusius iššūkius galima pašalinti iš sąrašo",
+      "Iššūkyje be telefono sekundės, likusios grįžti, dabar daug didesnės"
     ]
   }
 }
