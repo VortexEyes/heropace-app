@@ -1,17 +1,17 @@
 {
-  "code": 25,
-  "name": "0.25",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.25.apk",
+  "code": 26,
+  "name": "0.26",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.26.apk",
   "news": {
     "en": [
-      "A new gift for one of our testers, with three furry animals",
-      "A gift can now hold several animals, and you switch between them in the wardrobe",
-      "Got a gift code? Enter it in Settings"
+      "Up to three pets can come along at once, choose them in the wardrobe",
+      "Six new animals in the shop: penguin, seal, raccoon, otter, koala and highland calf",
+      "The ordinary animals and the ones from gifts now have real-looking fur, and yours stay yours"
     ],
     "lt": [
-      "Nauja dovana vienam iš mūsų testuotojų, su trimis pūkuotais gyvūnais",
-      "Dovanoje dabar gali būti keli gyvūnai, o juos keisti galima spintoje",
-      "Turi dovanos kodą? Įvesk jį nustatymuose"
+      "Kartu gali eiti iki trijų gyvūnų, pasirink juos spintoje",
+      "Šeši nauji gyvūnai parduotuvėje: pingviniukas, ruoniukas, meškėnas, ūdriukas, koala ir škotų veršiukas",
+      "Paprasti ir dovanų gyvūnai dabar atrodo kaip tikri, o turimi lieka tavo"
     ]
   }
 }
