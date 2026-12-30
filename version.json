@@ -1,17 +1,17 @@
 {
-  "code": 27,
-  "name": "0.27",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.27.apk",
+  "code": 28,
+  "name": "0.28",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.28.apk",
   "news": {
     "en": [
-      "Six new backgrounds with cars, each with a car of its own",
-      "Street after rain, neon street, mountain road, autumn yard, desert road and garage",
-      "Find them in the wardrobe under Scenes, and try them before you buy"
+      "If the phone closes the game while you write, your text is still there when you come back",
+      "The Today screen fits very large text and long names",
+      "Double taps no longer cause trouble, for example when starting a quest"
     ],
     "lt": [
-      "Šeši nauji fonai su automobiliais, kiekviename vis kitas automobilis",
-      "Gatvė po lietaus, neoninė gatvė, kalnų kelias, rudeninis kiemas, dykumos kelias ir garažas",
-      "Rasi juos drabužinėje, skiltyje „Fonai“, ir gali išbandyti prieš pirkdamas"
+      "Jei telefonas uždaro žaidimą, kol rašai, grįžus tekstas bus išlikęs",
+      "Šiandienos ekrane telpa labai didelis tekstas ir ilgi pavadinimai",
+      "Dvigubas bakstelėjimas nebekelia bėdų, pavyzdžiui, pradedant žygį"
     ]
   }
 }
