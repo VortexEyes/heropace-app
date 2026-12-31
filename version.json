@@ -1,17 +1,19 @@
 {
-  "code": 28,
-  "name": "0.28",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.28.apk",
+  "code": 29,
+  "name": "0.29",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.29.apk",
   "news": {
     "en": [
-      "If the phone closes the game while you write, your text is still there when you come back",
-      "The Today screen fits very large text and long names",
-      "Double taps no longer cause trouble, for example when starting a quest"
+      "Pants, shoes and extras for your character, such as a scarf, a cape, a guitar and wings",
+      "13 new outfits and 11 new hats in the wardrobe",
+      "More free looks: hair, hair colours, faces, eyes, beards, glasses and earrings",
+      "Hidden surprises are easier to tap"
     ],
     "lt": [
-      "Jei telefonas uždaro žaidimą, kol rašai, grįžus tekstas bus išlikęs",
-      "Šiandienos ekrane telpa labai didelis tekstas ir ilgi pavadinimai",
-      "Dvigubas bakstelėjimas nebekelia bėdų, pavyzdžiui, pradedant žygį"
+      "Kelnės, batai ir priedai tavo veikėjui, pavyzdžiui, šalikas, apsiaustas, gitara ir sparnai",
+      "13 naujų aprangų ir 11 naujų kepurių drabužinėje",
+      "Daugiau nemokamos išvaizdos: šukuosenos, plaukų spalvos, veidai, akys, barzdos, akiniai ir auskarai",
+      "Paslėptas staigmenas lengviau paliesti"
     ]
   }
 }
