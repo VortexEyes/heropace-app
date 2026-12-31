@@ -1,19 +1,17 @@
 {
-  "code": 29,
-  "name": "0.29",
-  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.29.apk",
+  "code": 30,
+  "name": "0.30",
+  "apk": "https://raw.githubusercontent.com/VortexEyes/heropace-app/main/heropace-0.30.apk",
   "news": {
     "en": [
-      "Pants, shoes and extras for your character, such as a scarf, a cape, a guitar and wings",
-      "13 new outfits and 11 new hats in the wardrobe",
-      "More free looks: hair, hair colours, faces, eyes, beards, glasses and earrings",
-      "Hidden surprises are easier to tap"
+      "Clothes fit your character better",
+      "Hats sit on the forehead, with the hair under them",
+      "Legs go into tall shoes, and pants follow the legs"
     ],
     "lt": [
-      "Kelnės, batai ir priedai tavo veikėjui, pavyzdžiui, šalikas, apsiaustas, gitara ir sparnai",
-      "13 naujų aprangų ir 11 naujų kepurių drabužinėje",
-      "Daugiau nemokamos išvaizdos: šukuosenos, plaukų spalvos, veidai, akys, barzdos, akiniai ir auskarai",
-      "Paslėptas staigmenas lengviau paliesti"
+      "Drabužiai geriau tinka tavo veikėjui",
+      "Kepurės užsideda ant kaktos, o plaukai lieka po jomis",
+      "Kojos įlenda į aukštus batus, o kelnės priglunda prie kojų"
     ]
   }
 }
